@@ -28,7 +28,7 @@ MM is designed to do the following:
 
 ## What Problem Does Ministry Mapper Solve?
 
-Removes the use of paper slips which tends to go missing damages when returned to the conductors.
+Removes the use of paper slips which tends to go missing or damaged when returned to the conductors.
 
 Prevents overlapping of work when territories are shared among different publishers.
 
