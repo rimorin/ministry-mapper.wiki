@@ -1,4 +1,4 @@
-[[images/main_logo.png]]
+[[images/main_logo.jpg]]
 
 1. <a href="#what">What Is Ministry Mapper?</a>
 2. <a href="#purpose">What Is Ministry Mapper For?</a>
@@ -9,20 +9,21 @@
 
 ## What Is Ministry Mapper?
 
-MM is a cloud platform that helps congregations to manage and assign territories to the publishers.  MM does this by digitising the entire territory process.
+MM is a cloud platform that helps congregations to manage and assign territories to the publishers. MM does this by digitising the entire territory process.
 
 #### History of MM
 
-MM evolved out of a pet project that the MM team began in 2022.  In 2023, MM continued to evolve and mature, and a number of congregations are starting to adopt it.
+MM evolved out of a pet project that the MM team began in 2022. In 2023, MM continued to evolve and mature, and a number of congregations are starting to adopt it.
 
 <a name="purpose" />
 
 ## What Is Ministry Mapper For?
 
 MM is designed to do the following:
-* Help territory servants to manage congregation territories.
-* Help field service conductor to assign territory slips to publishers.
-* Enable near real-time collaboration between publishers.
+
+- Help territory servants to manage congregation territories.
+- Help field service conductor to assign territory slips to publishers.
+- Enable near real-time collaboration between publishers.
 
 <a name="problem" />
 
@@ -39,6 +40,7 @@ Removes the tediousness of monitoring every new changes to the territory.
 ## How Does Ministry Mapper Accomplish Its Goals?
 
 MM does this by:
-* Taking advantage of real-time database technologies to allow real-time updates to each publishers territory slip.
-* Using cloud asynchronous functions to automate the clean up of territory slips at the end of each field service day.
-* Leveraging on Google's cloud infrastructure to ensure stability and scalability.
+
+- Taking advantage of real-time database technologies to allow real-time updates to each publishers territory slip.
+- Using cloud asynchronous functions to automate the clean up of territory slips at the end of each field service day.
+- Leveraging on Google's cloud infrastructure to ensure stability and scalability.
