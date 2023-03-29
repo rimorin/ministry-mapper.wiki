@@ -1,10 +1,5 @@
 ## Flow Chart
 
-The following diagram shows what happens when you make a request to a service dependency by means of Hystrix:
-
-<a href="images/hystrix-command-flow-chart.png">[[images/hystrix-command-flow-chart-640.png]]
-_(Click for larger view)_ </a>
-
 The following sections will explain this flow in greater detail:
 
 1. <a href="#flow1">Create Congregation Details</a>
