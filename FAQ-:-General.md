@@ -51,3 +51,5 @@ Yes. Please contact me.
 <a name='Donation'/>
 
 ## I wish to support MM by making a donation. How can I do it?
+
+Please contact me and I'll provide a link that will allow you to make a donation to this platform.
