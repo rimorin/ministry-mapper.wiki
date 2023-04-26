@@ -21,7 +21,7 @@ The following excerpt is taken from the revised 2022 [PDPC](https://www.pdpc.gov
 
 > Second, the individual should be identifiable from the data. However, not all data that relates to an individual may identify the individual. For example, a residential address could also relate to another individual who resides there, and it may not be possible to identify a specific individual from the residential address. Data constitutes personal data if it is data about an individual who can be identified from that data on its own, or from that data and other information to which the organisation has or is likely to have access. For example, a mailing list of email addresses may not be personal data on its own, but if the list contains customer IDs that can be linked to records in the Customer Relationship Management (“CRM”) system, then the list may be considered personal data.
 
-MM tracks properties by address and race which itself does not make an individual identifiable. Therefore, the use of MM does not breach any personal data laws.
+MM tracks properties by address and race which in itself does not make the householder identifiable. Therefore, the use of MM does not breach any personal data laws.
 
 However, publishers are strongly reminded not to include any personal details of the householder under the notes of every property.
 
