@@ -15,7 +15,7 @@ It is deployed in the internet and ready for use.
 
 ## Does the use of the platform breach any local personal data laws?
 
-The following exempt is taken from the revised 2022 [PDPC](https://www.pdpc.gov.sg/overview-of-pdpa/the-legislation/personal-data-protection-act) guidelines.
+The following excerpt is taken from the revised 2022 [PDPC](https://www.pdpc.gov.sg/overview-of-pdpa/the-legislation/personal-data-protection-act) guidelines.
 
 > The most basic requirement for data to constitute personal data is that it is information about an identifiable individual. There are two principal considerations. First, is the purpose of information to be data about an individual or which relates to the individual. Examples include information about an individual’s health, educational and employment background, as well as an individual’s activities such as spending patterns. There will be situations where the personal data is incidental to the purpose of the information. For example, an internal investigations report that incidentally includes names and appointments of key actors involved in the incident under investigations. The content of individuals’ communications, such as email messages and text messages, in and of themselves will generally not be considered personal data, unless they contain information about an individual that can identify the individual.
 
