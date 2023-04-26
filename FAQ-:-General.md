@@ -11,6 +11,20 @@ I wanted a name that would reflect this particular responsibility of the territo
 
 It is deployed in the internet and ready for use.
 
+<a name='PersonalData'/>
+
+## Does the use of the platform breach any local personal data laws?
+
+The following exempt is taken from the revised 2022 [PDPC](https://www.pdpc.gov.sg/overview-of-pdpa/the-legislation/personal-data-protection-act) guidelines.
+
+> The most basic requirement for data to constitute personal data is that it is information about an identifiable individual. There are two principal considerations. First, is the purpose of information to be data about an individual or which relates to the individual. Examples include information about an individual’s health, educational and employment background, as well as an individual’s activities such as spending patterns. There will be situations where the personal data is incidental to the purpose of the information. For example, an internal investigations report that incidentally includes names and appointments of key actors involved in the incident under investigations. The content of individuals’ communications, such as email messages and text messages, in and of themselves will generally not be considered personal data, unless they contain information about an individual that can identify the individual.
+
+> Second, the individual should be identifiable from the data. However, not all data that relates to an individual may identify the individual. For example, a residential address could also relate to another individual who resides there, and it may not be possible to identify a specific individual from the residential address. Data constitutes personal data if it is data about an individual who can be identified from that data on its own, or from that data and other information to which the organisation has or is likely to have access. For example, a mailing list of email addresses may not be personal data on its own, but if the list contains customer IDs that can be linked to records in the Customer Relationship Management (“CRM”) system, then the list may be considered personal data.
+
+MM tracks properties by address and race which itself does not make an individual identifiable. Therefore, the use of MM does not breach any personal data laws.
+
+However, publishers are strongly reminded not to include any personal details of the householder under the notes of every property.
+
 <a name='Payment'/>
 
 ## Do I need to pay to use it?
