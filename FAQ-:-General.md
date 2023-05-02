@@ -38,6 +38,22 @@ It is free for use for now until further notice.
 There are many layers of security to ensure that MM is secure to use.
 However, users have a shared responsibility for the security of their accounts and slips.
 
+<a name='Reliability'/>
+
+## How reliable is the system?
+
+The MM engine is powered by Firebase which is backed by Google and [trusted by millions of businesses around the world](https://firebase.google.com/).
+
+Being backed by Google, Firebase operates under the Google Cloud Platform umbrella which is known for its reliability.
+
+Google guarantees a running [uptime of 99.5%](https://firebase.google.com/terms/service-level-agreement#1_service_commitment) for its Firebase platform.
+
+<a name='Reliability'/>
+
+## What is Firebase?
+
+Firebase is an app development platform that helps you build and grow apps and games users love. Backed by Google and trusted by millions of businesses around the world.
+
 <a name='Backup'/>
 
 ## Will my data be lost in the event of a system failure?
