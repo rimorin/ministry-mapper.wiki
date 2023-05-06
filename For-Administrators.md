@@ -1,6 +1,4 @@
-## Flow Chart
-
-The following sections will explain this flow in greater detail:
+## Contents
 
 1. <a href="#flow1">Create Congregation Details</a>
 1. <a href="#flow2">Create Territories</a>
