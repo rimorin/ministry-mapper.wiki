@@ -16,9 +16,9 @@ Once you are inside the page, select the “Create Account” button at the top-
 In the form, key in your desired username, email address, and password. For your 
 password, please take note:
 
-- Your password needs to have at least six characters.
-- Your password contains at least one number.
-- Your password contains at least one capital letter.
+- Your password needs to have at least _six_ characters.
+- Your password contains at least _one_ number.
+- Your password contains at least _one_ capital letter.
 
 Please key in the same password again in the “Confirm Password” section to ensure that your password is not mistyped the first time.
 
