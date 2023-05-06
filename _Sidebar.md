@@ -1,6 +1,6 @@
 - [Home](https://github.com/rimorin/ministry-mapper/wiki)
 - [Getting Started](https://github.com/rimorin/ministry-mapper/wiki/Getting-Started)
-- [How it Works](https://github.com/rimorin/ministry-mapper/wiki/How-it-Works)
+- [For Administrators](https://github.com/rimorin/ministry-mapper/wiki/For-Administrators)
 - [How To Use](https://github.com/rimorin/ministry-mapper/wiki/How-To-Use)
 - [FAQ : General](https://github.com/rimorin/ministry-mapper/wiki/FAQ%20:%20General)
 - [FAQ : Operational](https://github.com/rimorin/ministry-mapper/wiki/FAQ%20:%20Operational)
