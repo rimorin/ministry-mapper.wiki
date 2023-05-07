@@ -125,7 +125,7 @@ To add a unit number to a ministry slip, navigate to the desired ministry slip, 
 In the form for adding unit number, fill in the new unit number in the provided text box, and tap “Save”. Please note that you are only allowed to add one unit number at a time. To add more unit numbers, repeat the same steps in this section.
 To delete a unit number in a ministry slip, select the unit number found at the top row of the slip. In the form, select “Delete Unit”.  A warning notification will be shown to you to confirm the deletion process. Select “Yes, Delete It” once you have made sure of the unit number you would like disposed of.
 
-**Change Unit Sequence (for Public Addresses only)**
+### Change Unit Sequence (for Public Addresses only)
 
 To rearrange unit numbers in a ministry slip, select the unit number you would like reordered at the top row of the slip. In the form, modify the sequence number to where you want the unit number to be repositioned.
 “0” represents the unit being at the start of the slip, while subsequent digits will cause other units to be placed behind the “0”-sequenced unit. Please see below for a visual guide of the unit sequence of an address.
