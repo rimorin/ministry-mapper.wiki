@@ -16,7 +16,7 @@ To enter the Ministry Mapper website belonging to your congregation, please ente
 
 ## 2. Navigating Territories
 
-At the main page of your congregation’s Ministry Mapper, tap the “Select Territory” button located at the top right corner. You will see a list of territories appearing from the bottom of the page. Tap the desired territory you will be using for your field service ministry.
+At the main page of your congregation’s Ministry Mapper, tap the “Select Territory” button. If you are using a computer, the button will be located at the top right corner of the main page. If you are using a phone, select the button with three lines (☰) at the top right corner of the page, and select the "Select Territory" button. You will see a list of territories appearing from the bottom of the page. Tap the desired territory you will be using for your field service ministry.
 
 Once entering the territory page, you will see the list of various addresses allocated to that particular territory.
 
