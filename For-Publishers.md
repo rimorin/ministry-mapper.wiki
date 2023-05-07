@@ -73,7 +73,7 @@ The following initials will be shown on the slip belonging to the householder’
 
 ### Notes
 
-You may also include relevant notes about the unit that other publishers should know about, such as the unit being under renovation or is vacant. Kindly do not add any personal information in the notes section. Units that contain any notes will be indicated with a notepad icon (🗒️) on the slip.
+You may also include relevant notes about the unit that other publishers should know about, such as the unit being under renovation or is vacant. **Please do not include any personal information in the notes section.** Units that contain any notes will be indicated with a notepad icon (🗒️) on the slip.
 
 ### Additional Features for Private Addresses
 
