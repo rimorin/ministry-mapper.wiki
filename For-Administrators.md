@@ -48,7 +48,7 @@ To input units in the ‘Unit Sequence’ box, fill in the unit numbers present 
 
 Once you have filled in all of the public address details, tap “Save”. Your ministry slip will thereafter appear in the territory.
 
-**For Private Addresses**
+### For Private Addresses
 
 Public addresses create ministry slips that are used for private houses within an estate, such as bungalows, semi-detached houses and terraced houses.
 
@@ -86,11 +86,11 @@ To change a territory code or name, tap on “Select Territory” from the Minis
 
 Once you are at the territory page, select “Territory,” and tap on either “Change Code” or “Edit Current Name” from the dropdown list.
 
-**Change Territory Code**
+### Change Territory Code
 
 In the form for changing territory code, you will see both your existing territory code and a section to input your new territory code. Delete the existing code in that section, and fill in your desired new code. Tap on “Save” once you are satisfied with the change.
 
-**Change Territory Name**
+### Change Territory Name
 
 In the form for changing territory name, your current territory name will appear in the provided text box. To change the name, delete the current territory name in the box and enter your desired new territory name. Tap on “Save” once you are satisfied with the change.
 
@@ -100,15 +100,15 @@ In the form for changing territory name, your current territory name will appear
 
 To change the postal code or building/estate name of a ministry slip, navigate to the desired ministry slip, and tap on “Address”. Select either “Change Postal Code” or “Rename” in the dropdown list.
 
-**Change Postal Code**
+### Change Postal Code
 
 In the form for changing postal code, you will see both your existing postal code and a section to input your new postal code. Delete the existing code in that section, and fill in your desired new code. Tap on “Save” once you are satisfied with the change.
 
-**Change Address Name**
+### Change Address Name
 
 In the form for changing address name, your current address name will appear in the provided text box. To change the name, delete the current address name in the box and enter your desired new territory name. Tap on “Save” once you are satisfied with the change.
 
-**Add/Delete Floors (for Public Addresses only)**
+### Add/Delete Floors (for Public Addresses only)
 
 To add a floor number to a ministry slip, navigate to the desired ministry slip, and tap on “Address”. Select either “Add Higher Floor” or “Add Lower Floor” in the dropdown list:
 
@@ -119,7 +119,7 @@ Once added, the floor will immediately appear on the slip.
 
 To delete a floor number in a ministry slip, select the bin icon (🗑️) located beside the floor number you would like removed. A warning notification will be shown to you to confirm the deletion process. Select “Yes, Delete It” once you have made sure of the floor number you would like disposed of.
 
-**Add/Delete Units (for Public Addresses only)**
+### Add/Delete Units (for Public Addresses only)
 
 To add a unit number to a ministry slip, navigate to the desired ministry slip, and tap on “Address”. Select “Add Unit No.” in the dropdown list.
 In the form for adding unit number, fill in the new unit number in the provided text box, and tap “Save”. Please note that you are only allowed to add one unit number at a time. To add more unit numbers, repeat the same steps in this section.
@@ -131,11 +131,11 @@ To rearrange unit numbers in a ministry slip, select the unit number you would l
 “0” represents the unit being at the start of the slip, while subsequent digits will cause other units to be placed behind the “0”-sequenced unit. Please see below for a visual guide of the unit sequence of an address.
 Tap “Save” once you have keyed in the new sequence number to see the unit number be repositioned.
 
-**Change Territory Sequence (for Private Addresses only)**
+### Change Territory Sequence (for Private Addresses only)
 
 Please see “_For Publishers — Marking Slips_”.
 
-**Add/Delete House (for Private Addresses only)**
+### Add/Delete House (for Private Addresses only)
 
 To add a house to a ministry slip, navigate to the desired ministry slip, and tap on “Address”. Select “Add Property No.” in the dropdown list.
 
