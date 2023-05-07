@@ -14,7 +14,7 @@
 
 ## 1. Entering your Congregation’s Mapper
 
-To enter the Ministry Mapper website belonging to your congregation, please enter the Ministry Mapper's web address, followed by a slash (/) and your congregation code. For example, if your web address is `www.your-ministry-mapper-domain.com`, and you belong to the Greatville congregation with the congregation code `gv`, please type `www.your-ministry-mapper-domain.com/gv` in the address bar. Your mapper's web address and congregation code will be provided by either the Ministry Mapper team or your Service Overseer (SO).
+To enter the Ministry Mapper website belonging to your congregation, please enter the Ministry Mapper's web address, followed by a slash (/) and your congregation code. For example, if your web address is `www.your-ministry-mapper-domain.com`, and you belong to the Greatville congregation with the congregation code `gv`, please type `www.your-ministry-mapper-domain.com/gv` in the address bar. Your mapper's web address and congregation code will be provided by either your Ministry Mapper team or your Service Overseer (SO).
 
 <img src="https://user-images.githubusercontent.com/125553437/236673537-e5457f04-0a70-4050-987a-ef57f4b0e64c.png" width="30%">
 
@@ -51,7 +51,7 @@ In the form, fill in the building’s postal code and address name.
 
 Using the provided slider, select the number of floors the building has.
 
-To input units in the ‘Unit Sequence’ box, fill in the unit numbers present in the building in an ascending order. For example, if a HDB flat has the units 234, 236, and 238, please input them as “234, 236, 238”. Please use commas (,) to separate each unit number. You may view the correct and incorrect examples below for reference.
+To input units in the ‘Unit Sequence’ box, fill in the unit numbers present in the building in an ascending order. For example, if an apartment building has the units 234, 236, and 238, please input them as “234, 236, 238”. Please use commas (,) to separate each unit number. You may view the correct and incorrect examples below for reference.
 
 Once you have filled in all of the public address details, tap “Save”. Your ministry slip will thereafter appear in the territory.
 
@@ -74,7 +74,7 @@ Once you have filled in all of the private address details, tap “Save”. Your
 If you wish to delete a territory, navigate to the desired territory in the Ministry Mapper. In the territory, select “Territory” at the top of the page, and tap “Delete Current” in the dropdown list. A warning notification will be shown to you to confirm the deletion process. Select “Yes, Delete It” once you have made sure of the territory you would like disposed of.
 Please take note that you will not be able to restore the territory again once it has been permanently deleted.*
 
-_*Please inform the Ministry Mapper team if you have made a mistake in permanently deleting a territory._
+_*Please inform your Ministry Mapper team if you have made a mistake in permanently deleting a territory._
 
 <a name="5" />
 
@@ -83,7 +83,7 @@ _*Please inform the Ministry Mapper team if you have made a mistake in permanent
 If you wish to delete a slip, navigate to the desired slip in the Ministry Mapper. In the slip, select “Address,” and tap “Delete” in the dropdown list. A warning notification will be shown to you to confirm the deletion process. Select “Yes, Delete It” once you have made sure of the address you would like disposed of.
 Please take note that you will not be able to restore the slip again once it has been permanently deleted.*
 
-_*Please inform the Ministry Mapper team if you have made a mistake in permanently deleting a slip._
+_*Please inform your Ministry Mapper team if you have made a mistake in permanently deleting a slip._
 
 <a name="6" />
 
