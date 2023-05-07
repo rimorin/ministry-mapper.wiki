@@ -14,7 +14,7 @@
 
 ## 1. Entering your Congregation’s Mapper
 
-To enter the Ministry Mapper website belonging to your congregation, please enter the Ministry Mapper's web address, followed by a slash (/) and your congregation code. For example, if you belong to the Greatville congregation, and your congregation code is ‘**gv**’, kindly type `www.your-ministry-mapper-domain.com/gv` in the address bar. Your mapper's web address and congregation code will be provided by either the Ministry Mapper team or your Service Overseer (SO).
+To enter the Ministry Mapper website belonging to your congregation, please enter the Ministry Mapper's web address, followed by a slash (/) and your congregation code. For example, if your web address is **www.your-ministry-mapper-domain.com**, and you belong to the Greatville congregation with the congregation code ‘**gv**’, please type `www.your-ministry-mapper-domain.com/gv` in the address bar. Your mapper's web address and congregation code will be provided by either the Ministry Mapper team or your Service Overseer (SO).
 
 <img src="https://user-images.githubusercontent.com/125553437/236673537-e5457f04-0a70-4050-987a-ef57f4b0e64c.png" width="30%">
 
@@ -44,7 +44,7 @@ In the territory list, tap on your desired territory where you want the address 
 
 ### For Public Addresses
 
-Public addresses create ministry slips that are used for public buildings that have multiple floors, such as HDB flats, industrial buildings, or shopping malls.
+Public addresses create ministry slips that are used for public buildings that have multiple floors, such as apartment buildings, industrial buildings, or shopping malls.
 
 To create a public address, tap “New Address” at the top-right corner of the territory page. Select “Public” from the dropdown list.
 In the form, fill in the building’s postal code and address name.
