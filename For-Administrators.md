@@ -86,7 +86,7 @@ To change a territory code or name, tap on “Select Territory” from the Minis
 
 Once you are at the territory page, select “Territory,” and tap on either “Change Code” or “Edit Current Name” from the dropdown list.
 
-**Change Territory Code**
+## Change Territory Code
 
 In the form for changing territory code, you will see both your existing territory code and a section to input your new territory code. Delete the existing code in that section, and fill in your desired new code. Tap on “Save” once you are satisfied with the change.
 
