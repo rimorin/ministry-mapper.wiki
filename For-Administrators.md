@@ -14,7 +14,7 @@
 
 ## 1. Entering your Congregation’s Mapper
 
-To enter the Ministry Mapper website belonging to your congregation, please enter in the following website address: https://ministry-mapper.com/(your congregation code). For example, if you belong to the Greatville congregation, and your congregation code is ‘**gv**’, kindly type _https://ministry-mapper.com/gv_ in the address bar. Your congregation code will be provided by either the Ministry Mapper team or your Service Overseer (SO).
+To enter the Ministry Mapper website belonging to your congregation, please enter in the following website address: `ministry-mapper.com/(your congregation code)`. For example, if you belong to the Greatville congregation, and your congregation code is ‘**gv**’, kindly type `ministry-mapper.com/gv` in the address bar. Your congregation code will be provided by either the Ministry Mapper team or your Service Overseer (SO).
 
 <a name="2" />
 
