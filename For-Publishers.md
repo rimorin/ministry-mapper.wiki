@@ -13,7 +13,7 @@
 
 The sample image below shows the phone message that a conductor will send you when you are assigned a ministry slip.
 
-Kindly take note that the website name will start with [ministry-mapper.com](https://ministry-mapper.com/). If the given website has a different name or domain, please do not open the link, and inform your elder or Service Overseer (SO).
+If the given website has a different name or domain to the one your Ministry Mapper team has hosted, please do not open the link, and inform your elder, Ministry Mapper team or Service Overseer (SO).
 
 <a name="2" />
 
@@ -22,7 +22,7 @@ Kindly take note that the website name will start with [ministry-mapper.com](htt
 Upon opening and viewing the ministry slip, you should be able to see the following items:
 
 * The stated address of the slip
-* The floors and units (for public houses like HDB), or house property numbers (for private houses like bungalows)
+* The floors and units (for public houses like apartment buildings), or house property numbers (for private houses like bungalows)
 * An information button (ⓘ) located at the top right corner of the slip
 
 If any of these details are missing in your slip, kindly inform your elder or SO.
