@@ -35,7 +35,7 @@ If you would like to create a new territory while in the middle of another terri
 
 In the territory list, tap on your desired territory where you want the address to be located.
 
-**For Public Addresses**
+### For Public Addresses
 
 Public addresses create ministry slips that are used for public buildings that have multiple floors, such as HDB flats, industrial buildings, or shopping malls.
 
