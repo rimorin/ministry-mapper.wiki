@@ -16,11 +16,18 @@
 
 To enter the Ministry Mapper website belonging to your congregation, please enter in the following website address: `ministry-mapper.com/(your congregation code)`. For example, if you belong to the Greatville congregation, and your congregation code is ‘**gv**’, kindly type `ministry-mapper.com/gv` in the address bar. Your congregation code will be provided by either the Ministry Mapper team or your Service Overseer (SO).
 
+<img src="https://user-images.githubusercontent.com/125553437/236673537-e5457f04-0a70-4050-987a-ef57f4b0e64c.png" width="30%">
+
+<img src="https://user-images.githubusercontent.com/125553437/236673552-d445d29a-38c5-4d20-b45f-c7af534202ff.png" width="30%">
+
+Once you have entered your mapper belonging to your congregation, login to the mapper by entering your registered email address and password. You will thereafter enter the mapper's main page, with your congregation name stated at the top left corner of the page.
+
 <a name="2" />
 
 ## 2. Create Territories
 
-At the main page of your congregation’s Ministry Mapper, select the “Create Territory” button located at the top right corner. A “Create New Territory” form will appear.
+At the main page of your congregation’s Ministry Mapper, select the “Create Territory” button. If you are using a computer, the button will be located at the top right corner of the main page. If you are using a phone, select the button with three lines (☰) at the top right corner of the page, and select the "Create Territory" button. A “Create New Territory” form will appear.
+
 In the form, enter your desired territory code and the name of your territory. (Please discuss with your SO on what codes to use for your own territory.)
 
 Once the form has been filled, select the blue “Save” button. You will receive a notification informing you of the created territory. Once clicking the “Ok” button, the Ministry Mapper website will refresh.
