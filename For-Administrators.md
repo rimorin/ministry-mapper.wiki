@@ -12,13 +12,13 @@
 
 <a name="1" />
 
-### 1. Entering your Congregation’s Mapper
+## 1. Entering your Congregation’s Mapper
 
 To enter the Ministry Mapper website belonging to your congregation, please enter in the following website address: https://ministry-mapper.com/(your congregation code). For example, if you belong to the Greatville congregation, and your congregation code is ‘**gv**’, kindly type _https://ministry-mapper.com/gv_ in the address bar. Your congregation code will be provided by either the Ministry Mapper team or your Service Overseer (SO).
 
 <a name="2" />
 
-### 2. Create Territories
+## 2. Create Territories
 
 At the main page of your congregation’s Ministry Mapper, select the “Create Territory” button located at the top right corner. A “Create New Territory” form will appear.
 In the form, enter your desired territory code and the name of your territory. (Please discuss with your SO on what codes to use for your own territory.)
@@ -31,7 +31,7 @@ If you would like to create a new territory while in the middle of another terri
 
 <a name="3" />
 
-### 3. Create Addresses
+## 3. Create Addresses
 
 In the territory list, tap on your desired territory where you want the address to be located.
 
@@ -62,7 +62,7 @@ Once you have filled in all of the private address details, tap “Save”. Your
 
 <a name="4" />
 
-### 4. Deleting Territories
+## 4. Deleting Territories
 
 If you wish to delete a territory, navigate to the desired territory in the Ministry Mapper. In the territory, select “Territory” at the top of the page, and tap “Delete Current” in the dropdown list. A warning notification will be shown to you to confirm the deletion process. Select “Yes, Delete It” once you have made sure of the territory you would like disposed of.
 Please take note that you will not be able to restore the territory again once it has been permanently deleted.*
@@ -71,7 +71,7 @@ _*Please inform the Ministry Mapper team if you have made a mistake in permanent
 
 <a name="5" />
 
-### 5. Deleting Addresses
+## 5. Deleting Addresses
 
 If you wish to delete a slip, navigate to the desired slip in the Ministry Mapper. In the slip, select “Address,” and tap “Delete” in the dropdown list. A warning notification will be shown to you to confirm the deletion process. Select “Yes, Delete It” once you have made sure of the address you would like disposed of.
 Please take note that you will not be able to restore the slip again once it has been permanently deleted.*
@@ -80,13 +80,13 @@ _*Please inform the Ministry Mapper team if you have made a mistake in permanent
 
 <a name="6" />
 
-### 6. Modifying Existing Territories
+## 6. Modifying Existing Territories
 
 To change a territory code or name, tap on “Select Territory” from the Ministry Mapper home page, or tap on the button with the territory code located at the top of the territory page you are currently viewing. Select the desired territory from the territory list that you want to modify the code/name.
 
 Once you are at the territory page, select “Territory,” and tap on either “Change Code” or “Edit Current Name” from the dropdown list.
 
-## Change Territory Code
+**Change Territory Code**
 
 In the form for changing territory code, you will see both your existing territory code and a section to input your new territory code. Delete the existing code in that section, and fill in your desired new code. Tap on “Save” once you are satisfied with the change.
 
@@ -96,7 +96,7 @@ In the form for changing territory name, your current territory name will appear
 
 <a name="7" />
 
-### 7. Modifying Existing Addresses
+## 7. Modifying Existing Addresses
 
 To change the postal code or building/estate name of a ministry slip, navigate to the desired ministry slip, and tap on “Address”. Select either “Change Postal Code” or “Rename” in the dropdown list.
 
@@ -145,7 +145,7 @@ To delete a house in a ministry slip, select the house on the slip. In the form,
 
 <a name="8" />
 
-### 8. Resetting Addresses
+## 8. Resetting Addresses
 
 To erase all* markings on a ministry slip, navigate to the desired slip. Tap the “Address” button, and select “Reset Status” in the dropdown list. A warning notification will be shown to you to confirm the reset process. Select “Yes, Reset It” once you have made sure of the ministry slip that you would like resetted.
 
@@ -153,7 +153,7 @@ _*Please note that DNCs, Invalid, ethnicity markings and notes in the slip will 
 
 <a name="9" />
 
-### 9. Resetting Territories
+## 9. Resetting Territories
 
 To erase all* markings on the ministry slips belonging to a territory, navigate to the desired territory. Tap the “Territory” button at the top of the page, and select “Reset Status” in the dropdown list. A warning notification will be shown to you to confirm the reset process. Select “Yes, Reset It” once you have made sure of the territory that you would like resetted.
 
