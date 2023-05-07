@@ -1,5 +1,5 @@
 - [Home](https://github.com/rimorin/ministry-mapper/wiki)
-- [Getting Started](https://github.com/rimorin/ministry-mapper/wiki/Getting-Started-(for-Administrators-and-Conductors))
+- [Getting Started (for Administrators and Conductors)](https://github.com/rimorin/ministry-mapper/wiki/Getting-Started-(for-Administrators-and-Conductors))
 - [For Administrators](https://github.com/rimorin/ministry-mapper/wiki/For-Administrators)
 - [For Conductors](https://github.com/rimorin/ministry-mapper/wiki/For-Conductors)
 - [For Publishers](https://github.com/rimorin/ministry-mapper/wiki/For-Publishers)
