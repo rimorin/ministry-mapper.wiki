@@ -1,14 +1,14 @@
 ## Contents
 
-1. <a href="1">Entering your Congregation’s Mapper</a>
-1. <a href="2">Create Territories</a>
-1. <a href="3">Create Addresses</a>
-1. <a href="4">Deleting Territories</a>
-1. <a href="5">Deleting Addresses</a>
-1. <a href="6">Modifying Existing Territories</a>
-1. <a href="7">Modifying Existing Addresses</a>
-1. <a href="8">Resetting Addresses</a>
-1. <a href="9">Resetting Territories</a>
+1. <a href="#1">Entering your Congregation’s Mapper</a>
+1. <a href="#2">Create Territories</a>
+1. <a href="#3">Create Addresses</a>
+1. <a href="#4">Deleting Territories</a>
+1. <a href="#5">Deleting Addresses</a>
+1. <a href="#6">Modifying Existing Territories</a>
+1. <a href="#7">Modifying Existing Addresses</a>
+1. <a href="#8">Resetting Addresses</a>
+1. <a href="#9">Resetting Territories</a>
 
 <a name="1" />
 
