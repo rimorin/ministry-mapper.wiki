@@ -13,6 +13,13 @@ You will first need to create an account before you can use the Mapper. To do so
 
 Once you are inside the website, select the “Create Account” button at the top-right corner (Fig. 1). A form will be displayed for you to fill in.
 
+<table><tr><td>
+<p align="center">
+   <img width="60%" src="https://user-images.githubusercontent.com/125553437/236739637-7aab97a7-5f74-493b-9908-7a9b14a212b3.png">
+<p align="center">Fig. 1</p>
+</p>
+</table></tr></td>
+
 In the form, key in your desired username, email address, and password. For your 
 password, please take note:
 
