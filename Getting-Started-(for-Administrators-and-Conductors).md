@@ -31,7 +31,22 @@ Please key in the same password again in the “Confirm Password” section to e
 
 If all of the above criteria are met, the checklist at the bottom of the form should all have green ticks (Fig. 2). If you notice any red crosses, kindly correct the error stated beside each cross.
 
+<table><tr><td>
+<p align="center">
+   <img width="60%" src="https://user-images.githubusercontent.com/125553437/236750195-e3245061-5770-4b03-8f29-580aa16df1b3.png">
+<p align="center">Fig. 2</p>
+</p>
+</table></tr></td>
+
+
 Select the “Create” button once all the criteria are met. You will receive a notification telling you to verify your email (Fig. 3).
+
+<table><tr><td>
+<p align="center">
+   <img width="60%" src="https://user-images.githubusercontent.com/125553437/236750766-e48dbd45-5559-4082-b470-958c5c14b306.png">
+<p align="center">Fig. 3</p>
+</p>
+</table></tr></td>
 
 Please login to the email account that you registered with in the form. You will find the email message from us to verify your account.
 
