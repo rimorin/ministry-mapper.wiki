@@ -52,7 +52,7 @@ Please login to the email account that you registered with in the form. You will
 
 Select the link provided in the message to verify your email. If successful, the link will display a web page informing you that your email has been verified.
 
-It will take the Ministry Mapper team some time to confirm your identity. Based on who your role, you may either be assigned as an **Administrator** or a **Conductor**. Thereafter, we will provide a link to the Ministry Mapper belonging to your congregation. You may then proceed to login to the account you have created using the provided link.
+It will take the Ministry Mapper team some time to confirm your identity. Based on your role, you may either be assigned as an **Administrator** or a **Conductor**. Thereafter, we will provide a link to the Ministry Mapper belonging to your congregation. You may then proceed to login to the account you have created using the provided link.
 
 <a name="congregation" />
 
