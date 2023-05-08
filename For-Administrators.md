@@ -16,25 +16,63 @@
 
 To enter the Ministry Mapper website belonging to your congregation, please enter the Ministry Mapper's web address, followed by a slash (/) and your congregation code. For example, if your web address is `www.your-ministry-mapper-domain.com`, and you belong to the Greatville congregation with the congregation code `gv`, please type `www.your-ministry-mapper-domain.com/gv` in the address bar. Your mapper's web address and congregation code will be provided by either your Ministry Mapper team or your Service Overseer (SO).
 
-<img src="https://user-images.githubusercontent.com/125553437/236673537-e5457f04-0a70-4050-987a-ef57f4b0e64c.png" width="30%">
+Once you have entered your mapper belonging to your congregation, login to the mapper by entering your registered email address and password. You will thereafter enter the mapper's main page, with your congregation name stated at the top left corner of the page (Fig. 4).
 
-<img src="https://user-images.githubusercontent.com/125553437/236673552-d445d29a-38c5-4d20-b45f-c7af534202ff.png" width="30%">
-
-Once you have entered your mapper belonging to your congregation, login to the mapper by entering your registered email address and password. You will thereafter enter the mapper's main page, with your congregation name stated at the top left corner of the page.
+<table><tr><td>
+<p align="center">
+   <img width="60%" src="https://user-images.githubusercontent.com/125553437/236752858-5390173f-039e-4d85-aa17-044858b226b6.png">
+<p align="center">Fig. 4</p>
+</p>
+</table></tr></td>
 
 <a name="2" />
 
 ## 2. Create Territories
 
-At the main page of your congregation’s Ministry Mapper, select the “Create Territory” button. If you are using a computer, the button will be located at the top right corner of the main page. If you are using a phone, select the button with three lines (☰) at the top right corner of the page, and select the "Create Territory" button. A “Create New Territory” form will appear.
+At the main page of your congregation’s Ministry Mapper, select the “Create Territory” button. If you are using a computer, the button will be located at the top right corner of the main page (Fig. 5.1). If you are using a phone, select the button with three lines (☰) at the top right corner of the page, and select the "Create Territory" button (Fig. 5.2). A “Create New Territory” form will appear.
 
-In the form, enter your desired territory code and the name of your territory. (Please discuss with your SO on what codes to use for your own territory.)
+<table><tr><td>
+<p align="center">
+   <img width="60%" src="https://user-images.githubusercontent.com/125553437/236751484-e3503cde-faca-45cb-8d44-2440c97d3920.png">
+<p align="center">Fig. 5.1</p>
+</p>
+</table></tr></td>
 
-Once the form has been filled, select the blue “Save” button. You will receive a notification informing you of the created territory. Once clicking the “Ok” button, the Ministry Mapper website will refresh.
+<table><tr><td>
+<p align="center">
+   <img width="60%" src="https://user-images.githubusercontent.com/125553437/236752161-8fa2e976-d2d6-488c-89ee-47c5b08cf88f.png">
+<p align="center">Fig. 5.2</p>
+</p>
+</table></tr></td>
 
-Next, select the “Select Territory” button at the top right corner. Your created territory will now appear in the territory list, located at the bottom of the web page.
+In the form, enter your desired territory code and the name of your territory (Fig. 6). The congregation SO is to advise on codes to use for the territory.
 
-If you would like to create a new territory while in the middle of another territory page, tap the “Territory” button and select “Create New” from the dropdown list.
+<table><tr><td>
+<p align="center">
+   <img width="60%" src="https://user-images.githubusercontent.com/125553437/236753283-73f64a7b-e1da-4b57-972b-4e439037be1f.png">
+<p align="center">Fig. 6</p>
+</p>
+</table></tr></td>
+
+Once the form has been filled, select the “Save” button. You will receive a notification informing you of the created territory. Once clicking the “Ok” button, the Ministry Mapper website will refresh.
+
+Next, select the “Select Territory” button at the top right corner (Fig. 7). Your created territory will now appear in the territory list, located at the bottom of the web page.
+
+<table><tr><td>
+<p align="center">
+   <img width="60%" src="https://user-images.githubusercontent.com/125553437/236753489-bbf78aa2-0d18-4d19-83b0-8131097e564e.png">
+<p align="center">Fig. 7</p>
+</p>
+</table></tr></td>
+
+If you would like to create a new territory while in the middle of another territory page, tap the “Territory” button and select “Create New” from the dropdown list (Fig. 8).
+
+<table><tr><td>
+<p align="center">
+   <img width="60%" src="https://user-images.githubusercontent.com/125553437/236753858-e8b8d83b-efa2-4d85-8b72-fc7fbb73246a.png">
+<p align="center">Fig. 8</p>
+</p>
+</table></tr></td>
 
 <a name="3" />
 
@@ -46,12 +84,27 @@ In the territory list, tap on your desired territory where you want the address 
 
 Public addresses create ministry slips that are used for public buildings that have multiple floors, such as apartment buildings, industrial buildings, or shopping malls.
 
-To create a public address, tap “New Address” at the top-right corner of the territory page. Select “Public” from the dropdown list.
+To create a public address, tap “New Address” at the top-right corner of the territory page. Select “Public” from the dropdown list (Fig. 9).
+
+<table><tr><td>
+<p align="center">
+   <img width="60%" src="https://user-images.githubusercontent.com/125553437/236754085-4301929b-4ed5-4a83-b03f-39149c670b47.png">
+<p align="center">Fig. 9</p>
+</p>
+</table></tr></td>
+
 In the form, fill in the building’s postal code and address name.
 
 Using the provided slider, select the number of floors the building has.
 
-To input units in the ‘Unit Sequence’ box, fill in the unit numbers present in the building in an ascending order. For example, if an apartment building has the units 234, 236, and 238, please input them as “234, 236, 238”. Please use commas (,) to separate each unit number. You may view the correct and incorrect examples below for reference.
+To input units in the ‘Unit Sequence’ box, fill in the unit numbers present in the building in an ascending order. For example, if an apartment building has the units 234, 236, and 238, please input them as “234, 236, 238”. Please use commas (,) to separate each unit number. You may view the correct and incorrect examples below for reference (Fig. 10).
+
+<table><tr><td>
+<p align="center">
+   <img width="70%" src="https://user-images.githubusercontent.com/125553437/236756156-cc80eb47-c7d0-44df-9cc6-f79a53b34c59.png">
+<p align="center">Fig. 10</p>
+</p>
+</table></tr></td>
 
 Once you have filled in all of the public address details, tap “Save”. Your ministry slip will thereafter appear in the territory.
 
@@ -62,16 +115,30 @@ Public addresses create ministry slips that are used for private houses within a
 To create a private address, tap “New Address” at the top-right corner of the territory page. Select “Private” from the dropdown list.
 In the form, fill in the building’s postal code and address name.
 
-To input the individual house numbers in the ‘House Sequence’ box, fill in the numbers of each house in an ascending order. For example, if an estate has house numbers 16, 17, 18, and 19, please input them as “16, 17, 18, 19”. Please use commas (,) to separate each house number. You may view the correct and incorrect examples below for reference.
+To input the individual house numbers in the ‘House Sequence’ box, fill in the numbers of each house in an ascending order. For example, if an estate has house numbers 16, 17, 18, and 19, please input them as “16, 17, 18, 19”. Please use commas (,) to separate each house number. You may view the correct and incorrect examples below for reference (Fig. 11).
+
+<table><tr><td>
+<p align="center">
+   <img width="70%" src="https://user-images.githubusercontent.com/125553437/236757234-9378c3bd-c8e9-456a-a724-9c3f3719ef08.png">
+<p align="center">Fig. 11</p>
+</p>
+</table></tr></td>
 
 Once you have filled in all of the private address details, tap “Save”. Your ministry slip will thereafter appear in the territory.
-
 
 <a name="4" />
 
 ## 4. Deleting Territories
 
-If you wish to delete a territory, navigate to the desired territory in the Ministry Mapper. In the territory, select “Territory” at the top of the page, and tap “Delete Current” in the dropdown list. A warning notification will be shown to you to confirm the deletion process. Select “Yes, Delete It” once you have made sure of the territory you would like disposed of.
+If you wish to delete a territory, navigate to the desired territory in the Ministry Mapper. In the territory, select “Territory” at the top of the page, and tap “Delete Current” in the dropdown list (Fig. 12). A warning notification will be shown to you to confirm the deletion process. Select “Yes, Delete It” once you have made sure of the territory you would like disposed of.
+
+<table><tr><td>
+<p align="center">
+   <img width="70%" src="https://user-images.githubusercontent.com/125553437/236757749-9a398a74-fc6f-4e58-8377-83384094003a.png">
+<p align="center">Fig. 11</p>
+</p>
+</table></tr></td>
+
 Please take note that you will not be able to restore the territory again once it has been permanently deleted.*
 
 _*Please inform your Ministry Mapper team if you have made a mistake in permanently deleting a territory._
