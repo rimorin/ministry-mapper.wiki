@@ -135,7 +135,7 @@ If you wish to delete a territory, navigate to the desired territory in the Mini
 <table><tr><td>
 <p align="center">
    <img width="70%" src="https://user-images.githubusercontent.com/125553437/236757749-9a398a74-fc6f-4e58-8377-83384094003a.png">
-<p align="center">Fig. 11</p>
+<p align="center">Fig. 12</p>
 </p>
 </table></tr></td>
 
