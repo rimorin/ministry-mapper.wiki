@@ -42,3 +42,5 @@ A red notification box beside the “Assign” button will also appear. The numb
 Should there be any feedback provided by a publisher in the ministry slip, the “Feedback” button will blink on the slip in your territory list. To view the feedback, tap the “Feedback” button.
 
 You will now be able to view the feedback provided by the publisher. To go back to viewing the slip, tap the “Close” button.
+
+*Please inform your territory servant or SO if you notice any errors on the ministry slip (e.g. Missing floors or units).
