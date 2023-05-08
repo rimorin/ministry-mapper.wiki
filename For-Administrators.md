@@ -9,6 +9,9 @@
 1. <a href="#7">Modifying Existing Addresses</a>
 1. <a href="#8">Resetting Addresses</a>
 1. <a href="#9">Resetting Territories</a>
+1. <a href="#10">Assigning Slips (for Personal Territory)
+1. <a href="#11">Giving Instructions (to Publishers)</a>
+1. <a href="#12">Receiving Feedback (from Publishers)</a>
 
 <a name="1" />
 
@@ -232,3 +235,39 @@ _*Please note that DNCs, Invalid, ethnicity markings and notes in the slip will 
 To erase all* markings on the ministry slips belonging to a territory, navigate to the desired territory. Tap the “Territory” button at the top of the page, and select “Reset Status” in the dropdown list. A warning notification will be shown to you to confirm the reset process. Select “Yes, Reset It” once you have made sure of the territory that you would like resetted.
 
 _*Please note that DNCs, Invalid, ethnicity markings and notes in the slip will not be removed from the reset._
+
+<a name='10'/>
+
+## 10. Assigning Slips (for Personal Territory)
+
+If you are assigning a publisher a long-term ministry slip for their personal use, such as for letter writing ministry, tap the “Personal” button belonging to that slip. The button can be found underneath the ministry slip label.
+
+Select the expiry date of the ministry slip using the provided calendar. Optionally, you may input the name of the publisher whom you are assigning this slip to.
+
+You will now be prompted to send this assigned slip using an app. Select the communication app of choice that your congregation typically uses. (E.g. WhatsApp, Telegram, Discord, SMS, Facebook Messenger, etc.)
+
+In the app, select the contact you would like to send this assigned slip to.
+
+Send the message. You will send the recipient a message like the example image shown below if you are successful.
+
+The assigned slip will also be hidden within the mapper’s territory page once it has been successfully assigned. To view the slip again, tap on the ministry slip’s address name to reveal the slip.
+
+In the assigned slip, a red notification box beside the “Personal” button will also appear. The number that appears inside the box will be the number of times this ministry slip is being actively assigned.
+
+<a name='11'/>
+
+## 11. Giving Instructions (to Publishers)
+
+If you would like to send instructions to your publisher inside the slip, perhaps about splitting the same address between two pairs of publishers, you can do so by tapping on the “Instructions” button.
+
+In the provided instruction form, type in your instructions in the textbox and tap “Save”.
+
+<a name='12'/>
+
+## 12. Receiving Feedback (from Publishers)
+
+Should there be any feedback provided by a publisher in the ministry slip, the “Feedback” button will blink on the slip in your territory list. To view the feedback, tap the “Feedback” button.
+
+You will now be able to view the feedback provided by the publisher. To go back to viewing the slip, tap the “Close” button.
+
+If you would like to clear the feedback after reading, simply delete the written feedback in the textbox and tap “Save”.
