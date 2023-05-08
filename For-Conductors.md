@@ -3,6 +3,7 @@
 1. <a href="#1">Entering your Congregation’s Mapper</a>
 1. <a href="#2">Navigating Territories</a>
 1. <a href="#3">Assigning Slips (for House-to-house Ministry)</a>
+1. <a href="#4">Receiving Feedback (from Publishers)</a>
 
 <a name="1" />
 
@@ -33,3 +34,11 @@ Send the message. You will send the recipient a message like the example image s
 The assigned slip will also be hidden within the mapper’s territory page once it has been successfully assigned. To view the slip again, tap on the ministry slip’s address name to reveal the slip.
 
 A red notification box beside the “Assign” button will also appear. The number that appears inside the box will be the number of times this ministry slip is being actively assigned.
+
+<a name='4'/>
+
+## 4. Receiving Feedback (from Publishers)
+
+Should there be any feedback provided by a publisher in the ministry slip, the “Feedback” button will blink on the slip in your territory list. To view the feedback, tap the “Feedback” button.
+
+You will now be able to view the feedback provided by the publisher. To go back to viewing the slip, tap the “Close” button.
