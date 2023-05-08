@@ -4,8 +4,8 @@
 1. <a href="#2">Viewing the Slip</a>
 1. <a href="#3">Getting Directions</a>
 1. <a href="#4">Marking Slips</a>
-1. <a href="#5">Receiving Instructions (from Conductors)</a>
-1. <a href="#6">Giving Feedback (to Conductors)</a>
+1. <a href="#5">Receiving Instructions (from Administrators)</a>
+1. <a href="#6">Giving Feedback (to Administrators and Conductors)</a>
 
 <a name="1" />
 
@@ -87,7 +87,7 @@ Remember to tap “Save” after you have done marking the slip accordingly.
 
 <a name="5" />
 
-## 5. Receiving Instructions (from Conductors)
+## 5. Receiving Instructions (from Administrators)
 
 Should there be any instructions given to you by the conductor in the ministry slip, the information button (ⓘ) will blink in your slip. To view the instruction, tap the information button and select “Instructions” in the dropdown list.
 
@@ -95,7 +95,7 @@ You will now be able to view the instructions given to you by your conductor. To
 
 <a name="6" />
 
-## 6. Giving Feedback (to Conductors)
+## 6. Giving Feedback (to Administrators and Conductors)
 
 If you would like to send a feedback to your elder about the slip, perhaps concerning any mistakes found within its records, you can do so by tapping on the information button (ⓘ), and selecting “Feedback”.
 
