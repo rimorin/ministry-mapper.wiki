@@ -239,20 +239,43 @@ Tap “Save” once you have keyed in the new sequence number to see the unit nu
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="(https://user-images.githubusercontent.com/130913985/236977952-b2d7cd6d-84e4-4a03-aa6b-af7e19744b72.png)">
-   <img width="70%" src="(https://user-images.githubusercontent.com/130913985/236977957-5929dd99-ee92-4aa1-aed9-e432ccd4b7d0.png)">
-   <img width="70%" src="(https://user-images.githubusercontent.com/130913985/236977958-2377e8ed-d033-41bf-8507-02cd56611674.png)">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236978580-09b5eff5-c882-4467-b7ab-267a5f79172a.png">
+
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236977957-5929dd99-ee92-4aa1-aed9-e432ccd4b7d0.png">
+
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236977958-2377e8ed-d033-41bf-8507-02cd56611674.png">
 <p align="center">Fig. 17.0 - 17.2</p>
 </p>
 </table></tr></td>
 
 ### Change Territory Sequence (for Private Addresses only)
 
-Please see “_For Publishers — Marking Slips_”.
+In the ministry slips for private addresses, you will see the following items in the form:
+
+Territory Sequence indicates where each house is placed within the slip. “0” represents the house being at the start of the slip, while subsequent digits will cause other houses to be placed behind the “0”-sequenced house. Please see below for a visual guide of the territory sequence of an address (Fig. 18.0 - 18.2)
+
+<table><tr><td>
+<p align="center">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236979391-6bbe77c4-4c35-41e4-a43b-e22574249473.png">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236979396-e8875010-46cc-45fd-8ed3-3ddb9e86bfad.png">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236979402-b49b8512-d531-4e8a-8a19-4482f40cdc52.png">
+<p align="center">Fig. 18.0 - 18.2</p>
+</p>
+</table></tr></td>
+
+Property Postal is an optional postal code that you can input if the house itself has a different postal code on the estate. Saving an optional property postal code will cause a “Direction” button to appear within the form when it’s viewed by publishers again. This button can help publishers navigate on Google Maps using that specific postal code, rather than the one provided on the ministry slip itself.
+Remember to tap “Save” after you have done marking the slip accordingly.
 
 ### Add/Delete House (for Private Addresses only)
 
-To add a house to a ministry slip, navigate to the desired ministry slip, and tap on “Address”. Select “Add Property No.” in the dropdown list.
+To add a house to a ministry slip, navigate to the desired ministry slip, and tap on “Address”. Select “Add Property No.” in the dropdown list (Fig. 19.0).
+
+<table><tr><td>
+<p align="center">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236979660-f2f32756-7c60-448d-af2c-be3e93c37db9.png">
+<p align="center">Fig. 19.0</p>
+</p>
+</table></tr></td>
 
 In the form for adding property number, fill in the new property number in the provided text box, and tap “Save”. Please note that you are only allowed to add one property number at a time. To add more property numbers, repeat the same steps in this section.
 
@@ -262,7 +285,7 @@ To delete a house in a ministry slip, select the house on the slip. In the form,
 
 ## 8. Resetting Addresses
 
-To erase all* markings on a ministry slip, navigate to the desired slip. Tap the “Address” button, and select “Reset Status” in the dropdown list. A warning notification will be shown to you to confirm the reset process. Select “Yes, Reset It” once you have made sure of the ministry slip that you would like resetted.
+To erase all* markings on a ministry slip, navigate to the desired slip. Tap the “Address” button, and select “Reset Status” in the dropdown list (Fig 19.0). A warning notification will be shown to you to confirm the reset process. Select “Yes, Reset It” once you have made sure of the ministry slip that you would like resetted.
 
 _*Please note that DNCs, Invalid, ethnicity markings and notes in the slip will not be removed from the reset._
 
@@ -270,7 +293,14 @@ _*Please note that DNCs, Invalid, ethnicity markings and notes in the slip will 
 
 ## 9. Resetting Territories
 
-To erase all* markings on the ministry slips belonging to a territory, navigate to the desired territory. Tap the “Territory” button at the top of the page, and select “Reset Status” in the dropdown list. A warning notification will be shown to you to confirm the reset process. Select “Yes, Reset It” once you have made sure of the territory that you would like resetted.
+To erase all* markings on the ministry slips belonging to a territory, navigate to the desired territory. Tap the “Territory” button at the top of the page, and select “Reset Status” in the dropdown list (Fig 20.0). A warning notification will be shown to you to confirm the reset process. Select “Yes, Reset It” once you have made sure of the territory that you would like resetted.
+
+<table><tr><td>
+<p align="center">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236979811-481688d0-3032-4e7c-b765-ef931cf35f8f.png">
+<p align="center">Fig. 20.0</p>
+</p>
+</table></tr></td>
 
 _*Please note that DNCs, Invalid, ethnicity markings and notes in the slip will not be removed from the reset._
 
@@ -278,19 +308,55 @@ _*Please note that DNCs, Invalid, ethnicity markings and notes in the slip will 
 
 ## 10. Assigning Slips (for Personal Territory)
 
-If you are assigning a publisher a long-term ministry slip for their personal use, such as for letter writing ministry, tap the “Personal” button belonging to that slip. The button can be found underneath the ministry slip label.
+If you are assigning a publisher a long-term ministry slip for their personal use, such as for letter writing ministry, tap the “Personal” button belonging to that slip. The button can be found underneath the ministry slip label (Fig 21.0).
 
-Select the expiry date of the ministry slip using the provided calendar. Optionally, you may input the name of the publisher whom you are assigning this slip to.
+<table><tr><td>
+<p align="center">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236981180-b9bab78e-e2f0-41cc-a601-f94468684065.png">
+<p align="center">Fig. 21.0</p>
+</p>
+</table></tr></td>
 
-You will now be prompted to send this assigned slip using an app. Select the communication app of choice that your congregation typically uses. (E.g. WhatsApp, Telegram, Discord, SMS, Facebook Messenger, etc.)
+Select the expiry date of the ministry slip using the provided calendar. Optionally, you may input the name of the publisher whom you are assigning this slip to (Fig 21.1 - 21.2).
+
+<table><tr><td>
+<p align="center">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236981271-89e39417-5058-4a67-990c-5850f9fb57f4.png">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236981391-94107436-ca76-49fa-9db4-593ffc90bdd0.png">
+<p align="center">Fig. 21.1 - 21.2</p>
+</p>
+</table></tr></td>
+
+You will now be prompted to send this assigned slip using an app (Fig 21.3). Select the communication app of choice that your congregation typically uses. (E.g. WhatsApp, Telegram, Discord, SMS, Facebook Messenger, etc.)
+
+<table><tr><td>
+<p align="center">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236981930-cf390ed1-600e-485b-a986-d4887dc35e17.png">
+<p align="center">Fig. 21.3</p>
+</p>
+</table></tr></td>
 
 In the app, select the contact you would like to send this assigned slip to.
 
-Send the message. You will send the recipient a message like the example image shown below if you are successful.
+Send the message. You will send the recipient a message like the example image shown below if you are successful (Fig 21.4).
+
+<table><tr><td>
+<p align="center">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236982041-1abad56c-5e4e-4b39-8776-8e24ed9d59e1.png">
+<p align="center">Fig. 21.4</p>
+</p>
+</table></tr></td>
 
 The assigned slip will also be hidden within the mapper’s territory page once it has been successfully assigned. To view the slip again, tap on the ministry slip’s address name to reveal the slip.
 
-In the assigned slip, a red notification box beside the “Personal” button will also appear. The number that appears inside the box will be the number of times this ministry slip is being actively assigned.
+In the assigned slip, a red notification box beside the “Personal” button will also appear (Fig 21.5). The number that appears inside the box will be the number of times this ministry slip is being actively assigned.
+
+<table><tr><td>
+<p align="center">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236982131-d006e9a8-f8f6-4350-b51a-4981818aee15.png">
+<p align="center">Fig. 21.5</p>
+</p>
+</table></tr></td>
 
 <a name='11'/>
 
@@ -304,7 +370,15 @@ In the provided instruction form, type in your instructions in the textbox and t
 
 ## 12. Receiving Feedback (from Publishers)
 
-Should there be any feedback provided by a publisher in the ministry slip, the “Feedback” button will blink on the slip in your territory list. To view the feedback, tap the “Feedback” button.
+Should there be any feedback provided by a publisher in the ministry slip, the “Feedback” button will blink on the slip in your territory list (Fig 22.0). To view the feedback, tap the “Feedback” button (Fig 22.1).
+
+<table><tr><td>
+<p align="center">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236982297-8b085184-70ee-4ab9-8798-6264995dc95e.png">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236982393-6069ccc2-278b-45a8-98c3-8d689b8edae4.png">
+<p align="center">Fig. 22.0 - 22.1</p>
+</p>
+</table></tr></td>
 
 You will now be able to view the feedback provided by the publisher. To go back to viewing the slip, tap the “Close” button.
 
