@@ -151,7 +151,6 @@ _*Please inform your Ministry Mapper team if you have made a mistake in permanen
 ## 5. Deleting Addresses
 
 If you wish to delete a slip, navigate to the desired slip in the Ministry Mapper. In the slip, select “Address,” and tap “Delete” in the dropdown list (Fig. 13). A warning notification will be shown to you to confirm the deletion process. Select “Yes, Delete It” once you have made sure of the address you would like disposed of.
-Please take note that you will not be able to restore the slip again once it has been permanently deleted.*
 
 <table><tr><td>
 <p align="center">
@@ -159,6 +158,8 @@ Please take note that you will not be able to restore the slip again once it has
 <p align="center">Fig. 13</p>
 </p>
 </table></tr></td>
+
+Please take note that you will not be able to restore the slip again once it has been permanently deleted.*
 
 _*Please inform your Ministry Mapper team if you have made a mistake in permanently deleting a slip._
 
@@ -168,7 +169,14 @@ _*Please inform your Ministry Mapper team if you have made a mistake in permanen
 
 To change a territory code or name, tap on “Select Territory” from the Ministry Mapper home page, or tap on the button with the territory code located at the top of the territory page you are currently viewing. Select the desired territory from the territory list that you want to modify the code/name.
 
-Once you are at the territory page, select “Territory,” and tap on either “Change Code” or “Edit Current Name” from the dropdown list.
+Once you are at the territory page, select “Territory,” and tap on either “Change Code” or “Edit Current Name” from the dropdown list (Fig. 14).
+
+<table><tr><td>
+<p align="center">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236977348-0664669a-19f8-4982-928a-a9eaf5947e48.png">
+<p align="center">Fig. 14</p>
+</p>
+</table></tr></td>
 
 ### Change Territory Code
 
@@ -182,7 +190,14 @@ In the form for changing territory name, your current territory name will appear
 
 ## 7. Modifying Existing Addresses
 
-To change the postal code or building/estate name of a ministry slip, navigate to the desired ministry slip, and tap on “Address”. Select either “Change Postal Code” or “Rename” in the dropdown list.
+To change the postal code or building/estate name of a ministry slip, navigate to the desired ministry slip, and tap on “Address”. Select either “Change Postal Code” or “Rename” in the dropdown list (Fig. 15).
+
+<table><tr><td>
+<p align="center">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236977568-b8beaccb-3f55-4498-98db-187ef1e78a02.png">
+<p align="center">Fig. 15</p>
+</p>
+</table></tr></td>
 
 ### Change Postal Code
 
@@ -194,10 +209,17 @@ In the form for changing address name, your current address name will appear in 
 
 ### Add/Delete Floors (for Public Addresses only)
 
-To add a floor number to a ministry slip, navigate to the desired ministry slip, and tap on “Address”. Select either “Add Higher Floor” or “Add Lower Floor” in the dropdown list:
+To add a floor number to a ministry slip, navigate to the desired ministry slip, and tap on “Address”. Select either “Add Higher Floor” or “Add Lower Floor” in the dropdown list (Fig. 16):
 
 * “Add Higher Floor” allows you to add a floor above the highest floor stated on the ministry slip.
 * “Add Lower Floor'' allows you to add a floor below the lowest floor stated on the ministry slip. However, you cannot add any additional floors below the first floor.
+
+<table><tr><td>
+<p align="center">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236977802-b0895ede-f9c5-4d1f-855e-20038f8c213e.png">
+<p align="center">Fig. 16</p>
+</p>
+</table></tr></td>
 
 Once added, the floor will immediately appear on the slip.
 
@@ -212,8 +234,17 @@ To delete a unit number in a ministry slip, select the unit number found at the 
 ### Change Unit Sequence (for Public Addresses only)
 
 To rearrange unit numbers in a ministry slip, select the unit number you would like reordered at the top row of the slip. In the form, modify the sequence number to where you want the unit number to be repositioned.
-“0” represents the unit being at the start of the slip, while subsequent digits will cause other units to be placed behind the “0”-sequenced unit. Please see below for a visual guide of the unit sequence of an address.
+“0” represents the unit being at the start of the slip, while subsequent digits will cause other units to be placed behind the “0”-sequenced unit. Please see below for a visual guide of the unit sequence of an address (Fig. 17.0 - 17.2).
 Tap “Save” once you have keyed in the new sequence number to see the unit number be repositioned.
+
+<table><tr><td>
+<p align="center">
+   <img width="70%" src="(https://user-images.githubusercontent.com/130913985/236977952-b2d7cd6d-84e4-4a03-aa6b-af7e19744b72.png)">
+   <img width="70%" src="(https://user-images.githubusercontent.com/130913985/236977957-5929dd99-ee92-4aa1-aed9-e432ccd4b7d0.png)">
+   <img width="70%" src="(https://user-images.githubusercontent.com/130913985/236977958-2377e8ed-d033-41bf-8507-02cd56611674.png)">
+<p align="center">Fig. 17.0 - 17.2</p>
+</p>
+</table></tr></td>
 
 ### Change Territory Sequence (for Private Addresses only)
 
