@@ -227,7 +227,7 @@ To delete a floor number in a ministry slip, select the bin icon (🗑️) locat
 
 ### Add/Delete Units (for Public Addresses only)
 
-To add a unit number to a ministry slip, navigate to the desired ministry slip, and tap on “Address”. Select “Add Unit No.” in the dropdown list.
+To add a unit number to a ministry slip, navigate to the desired ministry slip, and tap on “Address”. Select “Add Unit No.” in the dropdown list (Fig 16). 
 In the form for adding unit number, fill in the new unit number in the provided text box, and tap “Save”. Please note that you are only allowed to add one unit number at a time. To add more unit numbers, repeat the same steps in this section.
 To delete a unit number in a ministry slip, select the unit number found at the top row of the slip. In the form, select “Delete Unit”.  A warning notification will be shown to you to confirm the deletion process. Select “Yes, Delete It” once you have made sure of the unit number you would like disposed of.
 
@@ -383,7 +383,7 @@ Should there be any feedback provided by a publisher in the ministry slip, the �
 <table><tr><td>
 <p align="center">
    <img width="70%" src="https://user-images.githubusercontent.com/130913985/236982297-8b085184-70ee-4ab9-8798-6264995dc95e.png">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236982393-6069ccc2-278b-45a8-98c3-8d689b8edae4.png">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236982981-5f59c4e6-78ed-42c7-b2ff-ce7d6d9468b7.png">
 <p align="center">Fig. 23.0 - 23.1</p>
 </p>
 </table></tr></td>
