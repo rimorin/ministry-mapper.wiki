@@ -1,3 +1,5 @@
+<a name="Contents" />
+
 ## Contents
 
 1. <a href="#1">Receiving Slips</a>
@@ -156,3 +158,4 @@ In the provided Feedback form, type in your feedback in the textbox and tap “S
 </p>
 </table></tr></td>
 
+_**<a href="#Contents">Back to Top</a>**_
