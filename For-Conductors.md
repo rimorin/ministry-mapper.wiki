@@ -1,3 +1,5 @@
+<a name="Contents" />
+
 ## Contents
 
 1. <a href="#1">Entering your Congregation’s Mapper</a>
@@ -88,3 +90,5 @@ You will now be able to view the feedback provided by the publisher. To go back 
 </table></tr></td>
 
 *Please inform your territory servant or SO if you notice any errors on the ministry slip (e.g. Missing floors or units).
+
+_**<a href="#Contents">Back to Top</a>**_
