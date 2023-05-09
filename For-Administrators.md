@@ -391,3 +391,5 @@ Should there be any feedback provided by a publisher in the ministry slip, the �
 You will now be able to view the feedback provided by the publisher. To go back to viewing the slip, tap the “Close” button.
 
 If you would like to clear the feedback after reading, simply delete the written feedback in the textbox and tap “Save”.
+
+_**<a href="Contents">Back to Top</a>**_
