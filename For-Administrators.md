@@ -2,8 +2,6 @@
 
 ## Contents
 
-<a name="Contents" />
-
 1. <a href="#1">Entering your Congregation’s Mapper</a>
 1. <a href="#2">Create Territories</a>
 1. <a href="#3">Create Addresses</a>
@@ -396,4 +394,4 @@ You will now be able to view the feedback provided by the publisher. To go back 
 
 If you would like to clear the feedback after reading, simply delete the written feedback in the textbox and tap “Save”.
 
-_**<a href="Contents">Back to Top</a>**_
+_**<a href="#Contents">Back to Top</a>**_
