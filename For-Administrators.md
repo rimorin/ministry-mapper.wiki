@@ -1,6 +1,9 @@
 <a name="Contents" />
+
 ## Contents
+
 <a name="Contents" />
+
 1. <a href="#1">Entering your Congregation’s Mapper</a>
 1. <a href="#2">Create Territories</a>
 1. <a href="#3">Create Addresses</a>
