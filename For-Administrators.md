@@ -150,8 +150,15 @@ _*Please inform your Ministry Mapper team if you have made a mistake in permanen
 
 ## 5. Deleting Addresses
 
-If you wish to delete a slip, navigate to the desired slip in the Ministry Mapper. In the slip, select “Address,” and tap “Delete” in the dropdown list. A warning notification will be shown to you to confirm the deletion process. Select “Yes, Delete It” once you have made sure of the address you would like disposed of.
+If you wish to delete a slip, navigate to the desired slip in the Ministry Mapper. In the slip, select “Address,” and tap “Delete” in the dropdown list (Fig. 13). A warning notification will be shown to you to confirm the deletion process. Select “Yes, Delete It” once you have made sure of the address you would like disposed of.
 Please take note that you will not be able to restore the slip again once it has been permanently deleted.*
+
+<table><tr><td>
+<p align="center">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236977083-0e14b734-752c-492a-97db-d42a76b7faf9.png">
+<p align="center">Fig. 13</p>
+</p>
+</table></tr></td>
 
 _*Please inform your Ministry Mapper team if you have made a mistake in permanently deleting a slip._
 
