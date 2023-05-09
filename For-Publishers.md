@@ -75,16 +75,6 @@ The following initials will be shown on the slip belonging to the householder’
 
 You may also include relevant notes about the unit that other publishers should know about, such as the unit being under renovation or is vacant. **Please do not include any personal information in the notes section.** Units that contain any notes will be indicated with a notepad icon (🗒️) on the slip.
 
-### Additional Features for Private Addresses
-
-In the ministry slips for private addresses, you will also see the following items in the form:
-
-* **Territory Sequence** indicates where each house is placed within the slip. “0” represents the house being at the start of the slip, while subsequent digits will cause other houses to be placed behind the “0”-sequenced house. Please see below for a visual guide of the territory sequence of an address.
-
-* **Property Postal** is an optional postal code that you can input if the house itself has a different postal code on the estate. Saving an optional property postal code will cause a “Direction” button to appear within the form when it’s viewed by publishers again. This button can help publishers navigate on Google Maps using that specific postal code, rather than the one provided on the ministry slip itself.
-
-Remember to tap “Save” after you have done marking the slip accordingly.
-
 <a name="5" />
 
 ## 5. Receiving Instructions (from Administrators)
