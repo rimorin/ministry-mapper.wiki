@@ -362,21 +362,29 @@ In the assigned slip, a red notification box beside the “Personal” button wi
 
 ## 11. Giving Instructions (to Publishers)
 
-If you would like to send instructions to your publisher inside the slip, perhaps about splitting the same address between two pairs of publishers, you can do so by tapping on the “Instructions” button.
+If you would like to send instructions to your publisher inside the slip, perhaps about splitting the same address between two pairs of publishers, you can do so by tapping on the “Instructions” button (Fig 22.0).
 
-In the provided instruction form, type in your instructions in the textbox and tap “Save”.
+<table><tr><td>
+<p align="center">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236982737-51353a64-c415-4d52-b084-07d2bfda5264.png">
+   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236982807-678110be-42bd-4823-b3c5-5aaea3637def.png">
+<p align="center">Fig. 22.0 - 22.1</p>
+</p>
+</table></tr></td>
+
+In the provided instruction form (Fig 22.1), type in your instructions in the textbox and tap “Save”.
 
 <a name='12'/>
 
 ## 12. Receiving Feedback (from Publishers)
 
-Should there be any feedback provided by a publisher in the ministry slip, the “Feedback” button will blink on the slip in your territory list (Fig 22.0). To view the feedback, tap the “Feedback” button (Fig 22.1).
+Should there be any feedback provided by a publisher in the ministry slip, the “Feedback” button will blink on the slip in your territory list (Fig 23.0). To view the feedback, tap the “Feedback” button (Fig 23.1).
 
 <table><tr><td>
 <p align="center">
    <img width="70%" src="https://user-images.githubusercontent.com/130913985/236982297-8b085184-70ee-4ab9-8798-6264995dc95e.png">
    <img width="70%" src="https://user-images.githubusercontent.com/130913985/236982393-6069ccc2-278b-45a8-98c3-8d689b8edae4.png">
-<p align="center">Fig. 22.0 - 22.1</p>
+<p align="center">Fig. 23.0 - 23.1</p>
 </p>
 </table></tr></td>
 
