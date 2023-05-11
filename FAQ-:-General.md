@@ -7,9 +7,25 @@ I wanted a name that would reflect this particular responsibility of the territo
 
 <a name='Deployment'/>
 
-## How is this deployed?
+## How is this application deployed?
 
-It is deployed in the internet and ready for use.
+MM is a web-based application, thus it is deployed in the internet.
+
+<a name='SelfHost'/>
+
+## Can I deploy this application in my own environment?
+
+Short answer, yes.
+
+Please refer to the deployment instructions [here](https://github.com/rimorin/ministry-mapper#deployment).
+
+<a name='Hosted'/>
+
+## I do not wish to deploy this application on my own but I am still interested in using it. How can I do so?
+
+MM team operates a hosted environment for any congregation to use.
+
+Please contact me for more information.
 
 <a name='PersonalData'/>
 
@@ -53,12 +69,6 @@ Google guarantees a running [uptime of 99.5%](https://firebase.google.com/terms/
 ## Will my data be lost in the event of a system failure?
 
 Systems are in place to ensure that your data is backup on a regular basis.
-
-<a name='Contact'/>
-
-## I am interested to use this platform. Who do I contact?
-
-You can contact me. You can find ways of contacting me [here](https://www.rimorin.com/).
 
 <a name='Support'/>
 
