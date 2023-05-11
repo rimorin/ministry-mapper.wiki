@@ -94,6 +94,8 @@ In the list of assignments, you will be able to view when each slip was assigned
 
 _*Personal slips can only be assigned by Administrators._
 
+Deleting an assigned slip will cause the ministry slip to expire/become unusable for publishers earlier. To do so, tap on the bin icon (🗑️) beside each assigned slip.
+
 <a name='4'/>
 
 ## 4. Receiving Feedback (from Publishers)
