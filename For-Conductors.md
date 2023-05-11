@@ -23,8 +23,8 @@ Once entering the territory page, you will see the list of various addresses all
 
 <table><tr><td>
 <p align="center">
-   <img width="25%" src="https://github.com/rimorin/ministry-mapper/assets/130913985/eae8cb43-c937-4cd5-b43e-8720a39a2600">
-   <img width="25%" src="https://github.com/rimorin/ministry-mapper/assets/130913985/16e583c5-5415-4ac8-9190-7ea34393e320">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/130913985/eae8cb43-c937-4cd5-b43e-8720a39a2600">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/130913985/16e583c5-5415-4ac8-9190-7ea34393e320">
 <p align="center">Fig. 1.0 - 1.1</p>
 </p>
 </table></tr></td>
@@ -37,7 +37,7 @@ To assign a desired address slip, tap the “Assign” button belonging to that 
 
 <table><tr><td>
 <p align="center">
-   <img width="25%" src="https://github.com/rimorin/ministry-mapper/assets/130913985/f20d8757-09ef-4db5-8b7d-516a9f18bfa3">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/130913985/f20d8757-09ef-4db5-8b7d-516a9f18bfa3">
 <p align="center">Fig. 2.0</p>
 </p>
 </table></tr></td>
@@ -46,7 +46,7 @@ You will now be prompted to send this assigned slip using an app (Fig 2.1). Sele
 
 <table><tr><td>
 <p align="center">
-   <img width="25%" src="https://github.com/rimorin/ministry-mapper/assets/130913985/b4b800f3-25d9-477d-90cf-3c1d3ea4c43d">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/130913985/b4b800f3-25d9-477d-90cf-3c1d3ea4c43d">
 <p align="center">Fig. 2.1</p>
 </p>
 </table></tr></td>
@@ -57,7 +57,7 @@ Send the message. You will send the recipient a message like the example image s
 
 <table><tr><td>
 <p align="center">
-   <img width="25%" src="https://github.com/rimorin/ministry-mapper/assets/130913985/ec24e40b-247c-46f3-8696-42b20d519af2">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/130913985/ec24e40b-247c-46f3-8696-42b20d519af2">
 <p align="center">Fig. 2.2</p>
 </p>
 </table></tr></td>
@@ -68,7 +68,7 @@ A red notification box beside the “Assign” button will also appear. The numb
 
 <table><tr><td>
 <p align="center">
-   <img width="25%" src="https://github.com/rimorin/ministry-mapper/assets/130913985/ca2f48fc-3849-4d91-902f-87f88813a66c">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/130913985/ca2f48fc-3849-4d91-902f-87f88813a66c">
 <p align="center">Fig. 2.3</p>
 </p>
 </table></tr></td>
@@ -83,8 +83,8 @@ You will now be able to view the feedback provided by the publisher. To go back 
 
 <table><tr><td>
 <p align="center">
-   <img width="25%" src="https://github.com/rimorin/ministry-mapper/assets/130913985/3e561bfe-efc5-43c3-94d1-dd549b64f9a9">
-   <img width="25%" src="https://github.com/rimorin/ministry-mapper/assets/130913985/cd5e0ce5-722c-46c0-b47b-c25d4d53e5a1">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/130913985/3e561bfe-efc5-43c3-94d1-dd549b64f9a9">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/130913985/cd5e0ce5-722c-46c0-b47b-c25d4d53e5a1">
 <p align="center">Fig. 3.0 - 3.1</p>
 </p>
 </table></tr></td>
