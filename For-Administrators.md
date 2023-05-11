@@ -38,14 +38,14 @@ At the main page of your congregation’s Ministry Mapper, select the “Create 
 
 <table><tr><td>
 <p align="center">
-   <img width="60%" src="https://user-images.githubusercontent.com/125553437/236751484-e3503cde-faca-45cb-8d44-2440c97d3920.png">
+   <img width="650px" src="https://user-images.githubusercontent.com/125553437/236751484-e3503cde-faca-45cb-8d44-2440c97d3920.png">
 <p align="center">Fig. 5.1</p>
 </p>
 </table></tr></td>
 
 <table><tr><td>
 <p align="center">
-   <img width="60%" src="https://user-images.githubusercontent.com/125553437/236752161-8fa2e976-d2d6-488c-89ee-47c5b08cf88f.png">
+   <img width="650px" src="https://user-images.githubusercontent.com/125553437/236752161-8fa2e976-d2d6-488c-89ee-47c5b08cf88f.png">
 <p align="center">Fig. 5.2</p>
 </p>
 </table></tr></td>
@@ -54,7 +54,7 @@ In the form, enter your desired territory code and the name of your territory (F
 
 <table><tr><td>
 <p align="center">
-   <img width="60%" src="https://user-images.githubusercontent.com/125553437/236753283-73f64a7b-e1da-4b57-972b-4e439037be1f.png">
+   <img width="650px" src="https://user-images.githubusercontent.com/125553437/236753283-73f64a7b-e1da-4b57-972b-4e439037be1f.png">
 <p align="center">Fig. 6</p>
 </p>
 </table></tr></td>
@@ -65,7 +65,7 @@ Next, select the “Select Territory” button at the top right corner (Fig. 7).
 
 <table><tr><td>
 <p align="center">
-   <img width="60%" src="https://user-images.githubusercontent.com/125553437/236753489-bbf78aa2-0d18-4d19-83b0-8131097e564e.png">
+   <img width="650px" src="https://user-images.githubusercontent.com/125553437/236753489-bbf78aa2-0d18-4d19-83b0-8131097e564e.png">
 <p align="center">Fig. 7</p>
 </p>
 </table></tr></td>
@@ -74,7 +74,7 @@ If you would like to create a new territory while in the middle of another terri
 
 <table><tr><td>
 <p align="center">
-   <img width="60%" src="https://user-images.githubusercontent.com/125553437/236753858-e8b8d83b-efa2-4d85-8b72-fc7fbb73246a.png">
+   <img width="650px" src="https://user-images.githubusercontent.com/125553437/236753858-e8b8d83b-efa2-4d85-8b72-fc7fbb73246a.png">
 <p align="center">Fig. 8</p>
 </p>
 </table></tr></td>
@@ -93,7 +93,7 @@ To create a public address, tap “New Address” at the top-right corner of the
 
 <table><tr><td>
 <p align="center">
-   <img width="60%" src="https://user-images.githubusercontent.com/125553437/236754085-4301929b-4ed5-4a83-b03f-39149c670b47.png">
+   <img width="650px" src="https://user-images.githubusercontent.com/125553437/236754085-4301929b-4ed5-4a83-b03f-39149c670b47.png">
 <p align="center">Fig. 9</p>
 </p>
 </table></tr></td>
@@ -106,7 +106,7 @@ To input units in the ‘Unit Sequence’ box, fill in the unit numbers present 
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://user-images.githubusercontent.com/125553437/236756156-cc80eb47-c7d0-44df-9cc6-f79a53b34c59.png">
+   <img width="650px" src="https://user-images.githubusercontent.com/125553437/236756156-cc80eb47-c7d0-44df-9cc6-f79a53b34c59.png">
 <p align="center">Fig. 10</p>
 </p>
 </table></tr></td>
@@ -124,7 +124,7 @@ To input the individual house numbers in the ‘House Sequence’ box, fill in t
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://user-images.githubusercontent.com/125553437/236757234-9378c3bd-c8e9-456a-a724-9c3f3719ef08.png">
+   <img width="650px" src="https://user-images.githubusercontent.com/125553437/236757234-9378c3bd-c8e9-456a-a724-9c3f3719ef08.png">
 <p align="center">Fig. 11</p>
 </p>
 </table></tr></td>
@@ -139,7 +139,7 @@ If you wish to delete a territory, navigate to the desired territory in the Mini
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://user-images.githubusercontent.com/125553437/236757749-9a398a74-fc6f-4e58-8377-83384094003a.png">
+   <img width="650px" src="https://user-images.githubusercontent.com/125553437/236757749-9a398a74-fc6f-4e58-8377-83384094003a.png">
 <p align="center">Fig. 12</p>
 </p>
 </table></tr></td>
@@ -156,7 +156,7 @@ If you wish to delete a slip, navigate to the desired slip in the Ministry Mappe
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236977083-0e14b734-752c-492a-97db-d42a76b7faf9.png">
+   <img width="650px" src="https://user-images.githubusercontent.com/130913985/236977083-0e14b734-752c-492a-97db-d42a76b7faf9.png">
 <p align="center">Fig. 13</p>
 </p>
 </table></tr></td>
@@ -175,7 +175,7 @@ Once you are at the territory page, select “Territory,” and tap on either �
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236977348-0664669a-19f8-4982-928a-a9eaf5947e48.png">
+   <img width="650px" src="https://user-images.githubusercontent.com/130913985/236977348-0664669a-19f8-4982-928a-a9eaf5947e48.png">
 <p align="center">Fig. 14</p>
 </p>
 </table></tr></td>
@@ -196,7 +196,7 @@ To change the postal code or building/estate name of a ministry slip, navigate t
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236977568-b8beaccb-3f55-4498-98db-187ef1e78a02.png">
+   <img width="650px" src="https://user-images.githubusercontent.com/130913985/236977568-b8beaccb-3f55-4498-98db-187ef1e78a02.png">
 <p align="center">Fig. 15</p>
 </p>
 </table></tr></td>
@@ -218,7 +218,7 @@ To add a floor number to a ministry slip, navigate to the desired ministry slip,
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236977802-b0895ede-f9c5-4d1f-855e-20038f8c213e.png">
+   <img width="650px" src="https://user-images.githubusercontent.com/130913985/236977802-b0895ede-f9c5-4d1f-855e-20038f8c213e.png">
 <p align="center">Fig. 16</p>
 </p>
 </table></tr></td>
@@ -243,9 +243,9 @@ Tap “Save” once you have keyed in the new sequence number to see the unit nu
 <p align="center">
    <img width="650px" src="https://user-images.githubusercontent.com/130913985/236978580-09b5eff5-c882-4467-b7ab-267a5f79172a.png"></p>
 <p align="center">
-   <img width="40%" src="https://user-images.githubusercontent.com/130913985/236977957-5929dd99-ee92-4aa1-aed9-e432ccd4b7d0.png"></p>
+   <img width="450px" src="https://user-images.githubusercontent.com/130913985/236977957-5929dd99-ee92-4aa1-aed9-e432ccd4b7d0.png"></p>
 <p align="center">
-   <img width="40%" src="https://user-images.githubusercontent.com/130913985/236977958-2377e8ed-d033-41bf-8507-02cd56611674.png">
+   <img width="650px" src="https://user-images.githubusercontent.com/130913985/236977958-2377e8ed-d033-41bf-8507-02cd56611674.png">
 <p align="center">Fig. 17.0 - 17.2</p>
 </p>
 </table></tr></td>
@@ -258,11 +258,11 @@ Territory Sequence indicates where each house is placed within the slip. “0”
 
 <table><tr><td>
 <p align="center">
-   <img width="50%" src="https://user-images.githubusercontent.com/130913985/236979391-6bbe77c4-4c35-41e4-a43b-e22574249473.png"></p>
+   <img width="550px" src="https://user-images.githubusercontent.com/130913985/236979391-6bbe77c4-4c35-41e4-a43b-e22574249473.png"></p>
 <p align="center">
-   <img width="50%" src="https://user-images.githubusercontent.com/130913985/236979396-e8875010-46cc-45fd-8ed3-3ddb9e86bfad.png"></p>
+   <img width="450px" src="https://user-images.githubusercontent.com/130913985/236979396-e8875010-46cc-45fd-8ed3-3ddb9e86bfad.png"></p>
 <p align="center">
-   <img width="50%" src="https://user-images.githubusercontent.com/130913985/236979402-b49b8512-d531-4e8a-8a19-4482f40cdc52.png">
+   <img width="550px" src="https://user-images.githubusercontent.com/130913985/236979402-b49b8512-d531-4e8a-8a19-4482f40cdc52.png">
 <p align="center">Fig. 18.0 - 18.2</p>
 </p>
 </table></tr></td>
@@ -276,7 +276,7 @@ To add a house to a ministry slip, navigate to the desired ministry slip, and ta
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236979660-f2f32756-7c60-448d-af2c-be3e93c37db9.png">
+   <img width="650px" src="https://user-images.githubusercontent.com/130913985/236979660-f2f32756-7c60-448d-af2c-be3e93c37db9.png">
 <p align="center">Fig. 19.0</p>
 </p>
 </table></tr></td>
@@ -301,7 +301,7 @@ To erase all* markings on the ministry slips belonging to a territory, navigate 
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236979811-481688d0-3032-4e7c-b765-ef931cf35f8f.png">
+   <img width="650px" src="https://user-images.githubusercontent.com/130913985/236979811-481688d0-3032-4e7c-b765-ef931cf35f8f.png">
 <p align="center">Fig. 20.0</p>
 </p>
 </table></tr></td>
@@ -316,7 +316,7 @@ If you are assigning a publisher a long-term ministry slip for their personal us
 
 <table><tr><td>
 <p align="center">
-   <img width="25%" src="https://user-images.githubusercontent.com/130913985/236981180-b9bab78e-e2f0-41cc-a601-f94468684065.png">
+   <img width="300px" src="https://user-images.githubusercontent.com/130913985/236981180-b9bab78e-e2f0-41cc-a601-f94468684065.png">
 <p align="center">Fig. 21.0</p>
 </p>
 </table></tr></td>
@@ -325,8 +325,8 @@ Select the expiry date of the ministry slip using the provided calendar. Optiona
 
 <table><tr><td>
 <p align="center">
-   <img width="25%" src="https://user-images.githubusercontent.com/130913985/236981271-89e39417-5058-4a67-990c-5850f9fb57f4.png">
-   <img width="25%" src="https://user-images.githubusercontent.com/130913985/236981391-94107436-ca76-49fa-9db4-593ffc90bdd0.png">
+   <img width="300px" src="https://user-images.githubusercontent.com/130913985/236981271-89e39417-5058-4a67-990c-5850f9fb57f4.png">
+   <img width="300px" src="https://user-images.githubusercontent.com/130913985/236981391-94107436-ca76-49fa-9db4-593ffc90bdd0.png">
 <p align="center">Fig. 21.1 - 21.2</p>
 </p>
 </table></tr></td>
@@ -335,7 +335,7 @@ You will now be prompted to send this assigned slip using an app (Fig 21.3). Sel
 
 <table><tr><td>
 <p align="center">
-   <img width="25%" src="https://user-images.githubusercontent.com/130913985/236981930-cf390ed1-600e-485b-a986-d4887dc35e17.png">
+   <img width="300px" src="https://user-images.githubusercontent.com/130913985/236981930-cf390ed1-600e-485b-a986-d4887dc35e17.png">
 <p align="center">Fig. 21.3</p>
 </p>
 </table></tr></td>
@@ -346,7 +346,7 @@ Send the message. You will send the recipient a message like the example image s
 
 <table><tr><td>
 <p align="center">
-   <img width="25%" src="https://user-images.githubusercontent.com/130913985/236982041-1abad56c-5e4e-4b39-8776-8e24ed9d59e1.png">
+   <img width="300px" src="https://user-images.githubusercontent.com/130913985/236982041-1abad56c-5e4e-4b39-8776-8e24ed9d59e1.png">
 <p align="center">Fig. 21.4</p>
 </p>
 </table></tr></td>
@@ -357,7 +357,7 @@ In the assigned slip, a red notification box beside the “Personal” button wi
 
 <table><tr><td>
 <p align="center">
-   <img width="25%" src="https://user-images.githubusercontent.com/130913985/236982131-d006e9a8-f8f6-4350-b51a-4981818aee15.png">
+   <img width="300px" src="https://user-images.githubusercontent.com/130913985/236982131-d006e9a8-f8f6-4350-b51a-4981818aee15.png">
 <p align="center">Fig. 21.5</p>
 </p>
 </table></tr></td>
@@ -370,8 +370,8 @@ If you would like to send instructions to your publisher inside the slip, perhap
 
 <table><tr><td>
 <p align="center">
-   <img width="25%" src="https://user-images.githubusercontent.com/130913985/236982737-51353a64-c415-4d52-b084-07d2bfda5264.png">
-   <img width="25%" src="https://user-images.githubusercontent.com/130913985/236982807-678110be-42bd-4823-b3c5-5aaea3637def.png">
+   <img width="300px" src="https://user-images.githubusercontent.com/130913985/236982737-51353a64-c415-4d52-b084-07d2bfda5264.png">
+   <img width="300px" src="https://user-images.githubusercontent.com/130913985/236982807-678110be-42bd-4823-b3c5-5aaea3637def.png">
 <p align="center">Fig. 22.0 - 22.1</p>
 </p>
 </table></tr></td>
@@ -386,8 +386,8 @@ Should there be any feedback provided by a publisher in the ministry slip, the �
 
 <table><tr><td>
 <p align="center">
-   <img width="25%" src="https://user-images.githubusercontent.com/130913985/236982297-8b085184-70ee-4ab9-8798-6264995dc95e.png">
-   <img width="25%" src="https://user-images.githubusercontent.com/130913985/236982981-5f59c4e6-78ed-42c7-b2ff-ce7d6d9468b7.png">
+   <img width="300px" src="https://user-images.githubusercontent.com/130913985/236982297-8b085184-70ee-4ab9-8798-6264995dc95e.png">
+   <img width="300px" src="https://user-images.githubusercontent.com/130913985/236982981-5f59c4e6-78ed-42c7-b2ff-ce7d6d9468b7.png">
 <p align="center">Fig. 23.0 - 23.1</p>
 </p>
 </table></tr></td>
