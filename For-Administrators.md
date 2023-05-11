@@ -241,11 +241,11 @@ Tap “Save” once you have keyed in the new sequence number to see the unit nu
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236978580-09b5eff5-c882-4467-b7ab-267a5f79172a.png">
-
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236977957-5929dd99-ee92-4aa1-aed9-e432ccd4b7d0.png">
-
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236977958-2377e8ed-d033-41bf-8507-02cd56611674.png">
+   <img width="40%" src="https://user-images.githubusercontent.com/130913985/236978580-09b5eff5-c882-4467-b7ab-267a5f79172a.png"></p>
+<p align="center">
+   <img width="40%" src="https://user-images.githubusercontent.com/130913985/236977957-5929dd99-ee92-4aa1-aed9-e432ccd4b7d0.png"></p>
+<p align="center">
+   <img width="40%" src="https://user-images.githubusercontent.com/130913985/236977958-2377e8ed-d033-41bf-8507-02cd56611674.png">
 <p align="center">Fig. 17.0 - 17.2</p>
 </p>
 </table></tr></td>
@@ -258,9 +258,11 @@ Territory Sequence indicates where each house is placed within the slip. “0”
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236979391-6bbe77c4-4c35-41e4-a43b-e22574249473.png">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236979396-e8875010-46cc-45fd-8ed3-3ddb9e86bfad.png">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236979402-b49b8512-d531-4e8a-8a19-4482f40cdc52.png">
+   <img width="50%" src="https://user-images.githubusercontent.com/130913985/236979391-6bbe77c4-4c35-41e4-a43b-e22574249473.png"></p>
+<p align="center">
+   <img width="50%" src="https://user-images.githubusercontent.com/130913985/236979396-e8875010-46cc-45fd-8ed3-3ddb9e86bfad.png"></p>
+<p align="center">
+   <img width="50%" src="https://user-images.githubusercontent.com/130913985/236979402-b49b8512-d531-4e8a-8a19-4482f40cdc52.png">
 <p align="center">Fig. 18.0 - 18.2</p>
 </p>
 </table></tr></td>
@@ -314,7 +316,7 @@ If you are assigning a publisher a long-term ministry slip for their personal us
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236981180-b9bab78e-e2f0-41cc-a601-f94468684065.png">
+   <img width="25%" src="https://user-images.githubusercontent.com/130913985/236981180-b9bab78e-e2f0-41cc-a601-f94468684065.png">
 <p align="center">Fig. 21.0</p>
 </p>
 </table></tr></td>
@@ -323,8 +325,8 @@ Select the expiry date of the ministry slip using the provided calendar. Optiona
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236981271-89e39417-5058-4a67-990c-5850f9fb57f4.png">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236981391-94107436-ca76-49fa-9db4-593ffc90bdd0.png">
+   <img width="25%" src="https://user-images.githubusercontent.com/130913985/236981271-89e39417-5058-4a67-990c-5850f9fb57f4.png">
+   <img width="25%" src="https://user-images.githubusercontent.com/130913985/236981391-94107436-ca76-49fa-9db4-593ffc90bdd0.png">
 <p align="center">Fig. 21.1 - 21.2</p>
 </p>
 </table></tr></td>
@@ -333,7 +335,7 @@ You will now be prompted to send this assigned slip using an app (Fig 21.3). Sel
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236981930-cf390ed1-600e-485b-a986-d4887dc35e17.png">
+   <img width="25%" src="https://user-images.githubusercontent.com/130913985/236981930-cf390ed1-600e-485b-a986-d4887dc35e17.png">
 <p align="center">Fig. 21.3</p>
 </p>
 </table></tr></td>
@@ -344,7 +346,7 @@ Send the message. You will send the recipient a message like the example image s
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236982041-1abad56c-5e4e-4b39-8776-8e24ed9d59e1.png">
+   <img width="25%" src="https://user-images.githubusercontent.com/130913985/236982041-1abad56c-5e4e-4b39-8776-8e24ed9d59e1.png">
 <p align="center">Fig. 21.4</p>
 </p>
 </table></tr></td>
@@ -355,7 +357,7 @@ In the assigned slip, a red notification box beside the “Personal” button wi
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236982131-d006e9a8-f8f6-4350-b51a-4981818aee15.png">
+   <img width="25%" src="https://user-images.githubusercontent.com/130913985/236982131-d006e9a8-f8f6-4350-b51a-4981818aee15.png">
 <p align="center">Fig. 21.5</p>
 </p>
 </table></tr></td>
@@ -368,8 +370,8 @@ If you would like to send instructions to your publisher inside the slip, perhap
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236982737-51353a64-c415-4d52-b084-07d2bfda5264.png">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236982807-678110be-42bd-4823-b3c5-5aaea3637def.png">
+   <img width="25%" src="https://user-images.githubusercontent.com/130913985/236982737-51353a64-c415-4d52-b084-07d2bfda5264.png">
+   <img width="25%" src="https://user-images.githubusercontent.com/130913985/236982807-678110be-42bd-4823-b3c5-5aaea3637def.png">
 <p align="center">Fig. 22.0 - 22.1</p>
 </p>
 </table></tr></td>
@@ -384,8 +386,8 @@ Should there be any feedback provided by a publisher in the ministry slip, the �
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236982297-8b085184-70ee-4ab9-8798-6264995dc95e.png">
-   <img width="70%" src="https://user-images.githubusercontent.com/130913985/236982981-5f59c4e6-78ed-42c7-b2ff-ce7d6d9468b7.png">
+   <img width="25%" src="https://user-images.githubusercontent.com/130913985/236982297-8b085184-70ee-4ab9-8798-6264995dc95e.png">
+   <img width="25%" src="https://user-images.githubusercontent.com/130913985/236982981-5f59c4e6-78ed-42c7-b2ff-ce7d6d9468b7.png">
 <p align="center">Fig. 23.0 - 23.1</p>
 </p>
 </table></tr></td>
