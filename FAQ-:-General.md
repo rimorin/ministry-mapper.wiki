@@ -64,6 +64,20 @@ Being backed by Google, Firebase operates under the Google Cloud Platform umbrel
 
 Google guarantees a running [uptime of 99.5%](https://firebase.google.com/terms/service-level-agreement#1_service_commitment) for its Firebase platform.
 
+<a name='Outage'/>
+
+## Will there ever be a system failure?
+
+System outage is common even among the most reliable websites such as Google, Microsoft & Netflix.
+
+Therefore, although there is a SLA for the services used by MM, that does not guarantee a 100% uptime.
+
+In the event of a failure, congregations have the following options available while system is brought back up again.
+
+* Take a break
+* Informal Witnessing
+* Return Visits
+
 <a name='Backup'/>
 
 ## Will my data be lost in the event of a system failure?
