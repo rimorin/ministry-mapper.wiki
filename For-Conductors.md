@@ -90,7 +90,7 @@ You can view a list of all the ministry slips you have assigned to publishers.* 
 
 _*You can only view the slips that you have personally assigned. To see the slips that are assigned by other conductors or administrators, please enquire the particular conductor/administrator who have made the assignments._
 
-In the list of assignments, you will be able to view when each slip was assigned and will expire. You will also know which slips are  personal* or not. Only personal slips would have the publisher's name attached, provided that the one assigning has entered the publisher's name before assigning.
+In the list of assignments, you will be able to view when each slip was assigned and will expire. You will also know which slips are  personal* or not. Only personal slips would have the publisher's name attached, provided that the one assigning has also keyed in the publisher's name.
 
 _*Personal slips can only be assigned by Administrators._
 
