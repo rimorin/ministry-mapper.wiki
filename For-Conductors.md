@@ -75,6 +75,15 @@ A red notification box beside the “Assign” button will also appear. The numb
 
 <a name='4'/>
 
+You are also able to view how completed certain territories and individual addresses are based on percentages. For territories, the percentage will be shown at the top of the territory page, on the territory code button itself. For addresses, it will be on the top of each ministry slip, under the address name. A completion bar can be also seen underneath the stated percentage. (Fig. 2.4)
+
+<table><tr><td>
+<p align="center">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/125553437/21013a3d-433e-4597-a767-20c4fdef8676">
+<p align="center">Fig. 2.4</p>
+</p>
+</table></tr></td>
+
 ## 4. Receiving Feedback (from Publishers)
 
 Should there be any feedback provided by a publisher in the ministry slip, the “Feedback” button will blink on the slip in your territory list (Fig 3.0 - 3.1). To view the feedback, tap the “Feedback” button.
