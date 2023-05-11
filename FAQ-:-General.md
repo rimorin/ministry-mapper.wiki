@@ -82,7 +82,13 @@ However, outages often do not last very long. So in the event of a failure, cong
 
 ## Will my data be lost in the event of a system failure?
 
+No. 
+
+In the event of a failure, the database will likely be inaccessible but its data will remain intact.
+
 Systems are in place to ensure that your data is backup on a regular basis.
+
+In the worst case scenario, our administrators will restore your records based on the last backed up data.
 
 <a name='Support'/>
 
