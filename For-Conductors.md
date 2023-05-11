@@ -73,7 +73,7 @@ A red notification box beside the “Assign” button will also appear. The numb
 </p>
 </table></tr></td>
 
-<a name='4'/>
+### Completion Percentage
 
 You are also able to view how completed certain territories and individual addresses are based on percentages. For territories, the percentage will be shown at the top of the territory page, on the territory code button itself. For addresses, it will be on the top of each ministry slip, under the address name. A completion bar can be also seen underneath the stated percentage. (Fig. 2.4)
 
@@ -83,6 +83,18 @@ You are also able to view how completed certain territories and individual addre
 <p align="center">Fig. 2.4</p>
 </p>
 </table></tr></td>
+
+### List of Assignments
+
+You can view a list of all the ministry slips you have assigned to publishers.* To do so, tap the "Account" button at the top of the mapper page and select "Assignments" in the dropdown list.
+
+_*You can only view the slips that you have personally assigned. To see the slips that are assigned by other conductors or administrators, please enquire the particular conductor/administrator who have made the assignments._
+
+In the list of assignments, you will be able to view when each slip was assigned and will expire. You will also know which slips are  personal* or not. Only personal slips would have the publisher's name attached, provided that the one assigning has entered the publisher's name before assigning.
+
+_*Personal slips can only be assigned by Administrators._
+
+<a name='4'/>
 
 ## 4. Receiving Feedback (from Publishers)
 
