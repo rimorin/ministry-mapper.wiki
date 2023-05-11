@@ -68,11 +68,11 @@ Google guarantees a running [uptime of 99.5%](https://firebase.google.com/terms/
 
 ## Will there ever be a system failure?
 
-System outage is common even among the most reliable websites such as Google, Microsoft & Netflix.
+System outages are common even among the most reliable websites in the internet.
 
-Therefore, although there is a SLA for the services used by MM, that does not guarantee a 100% uptime.
+Therefore, it is not possible for any digital platforms to guarantee a 100% uptime.
 
-In the event of a failure, congregations have the following options available while system is brought back up again.
+However, outages often do not last very long. So in the event of a failure, congregations have the following options available while system is brought back up again.
 
 * Take a break
 * Informal Witnessing
