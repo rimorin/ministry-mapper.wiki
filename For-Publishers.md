@@ -19,7 +19,7 @@ If the given website has a different name or domain to the one your Ministry Map
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://github.com/rimorin/ministry-mapper/assets/130913985/86b4a899-06ee-4f5e-ae36-9fc99b9aa5aa">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/130913985/86b4a899-06ee-4f5e-ae36-9fc99b9aa5aa">
 <p align="center">Fig. 1</p>
 </p>
 </table></tr></td>
@@ -38,7 +38,7 @@ If any of these details are missing in your slip, kindly inform your elder or SO
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://github.com/rimorin/ministry-mapper/assets/130913985/d9a8051c-b813-41e1-8895-ce8262c3dee1">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/130913985/d9a8051c-b813-41e1-8895-ce8262c3dee1">
 <p align="center">Fig. 2</p>
 </p>
 </table></tr></td>
@@ -53,8 +53,8 @@ For private addresses, you may realise that there is a separate postal code for 
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://github.com/rimorin/ministry-mapper/assets/130913985/f914468a-80e5-4573-b08c-ac3065de13ac">
-   <img width="70%" src="https://github.com/rimorin/ministry-mapper/assets/130913985/5387c02d-a0a7-4a3a-9911-d30169ca69f9">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/130913985/f914468a-80e5-4573-b08c-ac3065de13ac">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/130913985/5387c02d-a0a7-4a3a-9911-d30169ca69f9">
 <p align="center">Fig. 3.0 - 3.1</p>
 </p>
 </table></tr></td>
@@ -67,7 +67,7 @@ To mark a unit or house on a ministry slip, tap on the box belonging to the desi
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://github.com/rimorin/ministry-mapper/assets/130913985/5d72d0ba-d96c-43fe-996b-3493622c8943">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/130913985/5d72d0ba-d96c-43fe-996b-3493622c8943">
 <p align="center">Fig. 4.0</p>
 </p>
 </table></tr></td>
@@ -88,7 +88,7 @@ In the row of statuses, tap the button belonging to the current status of the un
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://github.com/rimorin/ministry-mapper/assets/130913985/ff94ab16-4d0b-4581-894e-d924a149f358">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/130913985/ff94ab16-4d0b-4581-894e-d924a149f358">
 <p align="center">Fig. 4.1</p>
 </p>
 </table></tr></td>
@@ -111,7 +111,7 @@ The following initials will be shown on the slip belonging to the householder’
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://github.com/rimorin/ministry-mapper/assets/130913985/f081ed85-c35d-472a-9d50-622f469b9505">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/130913985/f081ed85-c35d-472a-9d50-622f469b9505">
 <p align="center">Fig. 4.3</p>
 </p>
 </table></tr></td>
@@ -128,7 +128,7 @@ Should there be any instructions given to you by the conductor in the ministry s
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://github.com/rimorin/ministry-mapper/assets/130913985/1174a818-7e8d-43a7-b910-4d0fb3a0f11c">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/130913985/1174a818-7e8d-43a7-b910-4d0fb3a0f11c">
 <p align="center">Fig. 5.0</p>
 </p>
 </table></tr></td>
@@ -137,7 +137,7 @@ You will now be able to view the instructions given to you by your conductor (Fi
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://github.com/rimorin/ministry-mapper/assets/130913985/2c2f9608-4ede-49cb-b334-9ad678fa9bc9">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/130913985/2c2f9608-4ede-49cb-b334-9ad678fa9bc9">
 <p align="center">Fig. 5.1</p>
 </p>
 </table></tr></td>
@@ -152,8 +152,8 @@ In the provided Feedback form, type in your feedback in the textbox and tap “S
 
 <table><tr><td>
 <p align="center">
-   <img width="70%" src="https://github.com/rimorin/ministry-mapper/assets/130913985/764118bc-b418-4ab7-9ce2-a628b6b7f155">
-   <img width="70%" src="https://github.com/rimorin/ministry-mapper/assets/130913985/95bbfd01-a6e6-43c8-b987-320545cb7807">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/130913985/764118bc-b418-4ab7-9ce2-a628b6b7f155">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/130913985/95bbfd01-a6e6-43c8-b987-320545cb7807">
 <p align="center">Fig. 6.0 - 6.1</p>
 </p>
 </table></tr></td>
