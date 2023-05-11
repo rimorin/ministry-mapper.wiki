@@ -116,6 +116,16 @@ The following initials will be shown on the slip belonging to the householder’
 </p>
 </table></tr></td>
 
+For addresses with large amount of units/houses, you will notice certain undone units/houses becoming emphasised with darker green outlines after 90% of the slip has been completed. This is to help you identify undone units/houses easily when there are many markings on the slip (Fig. 4.4).
+
+</table></tr></td>
+<table><tr><td>
+<p align="center">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/125553437/44fa74f4-4786-40bc-b259-0dd68c74545a">
+<p align="center">Fig. 4.4</p>
+</p>
+</table></tr></td>
+
 ### Notes
 
 You may also include relevant notes about the unit that other publishers should know about, such as the unit being under renovation or is vacant. **Please do not include any personal information in the notes section.** Units that contain any notes will be indicated with a notepad icon (🗒️) on the slip.
