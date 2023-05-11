@@ -241,7 +241,7 @@ Tap “Save” once you have keyed in the new sequence number to see the unit nu
 
 <table><tr><td>
 <p align="center">
-   <img width="40%" src="https://user-images.githubusercontent.com/130913985/236978580-09b5eff5-c882-4467-b7ab-267a5f79172a.png"></p>
+   <img width="650px" src="https://user-images.githubusercontent.com/130913985/236978580-09b5eff5-c882-4467-b7ab-267a5f79172a.png"></p>
 <p align="center">
    <img width="40%" src="https://user-images.githubusercontent.com/130913985/236977957-5929dd99-ee92-4aa1-aed9-e432ccd4b7d0.png"></p>
 <p align="center">
