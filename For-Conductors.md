@@ -77,6 +77,8 @@ A red notification box beside the “Assign” button will also appear. The numb
 
 You are also able to view how completed certain territories and individual addresses are based on percentages. For territories, the percentage will be shown at the top of the territory page, on the territory code button itself. For addresses, it will be on the top of each ministry slip, under the address name. A completion bar can be also seen underneath the stated percentage. (Fig. 2.4)
 
+
+
 <table><tr><td>
 <p align="center">
    <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/125553437/21013a3d-433e-4597-a767-20c4fdef8676">
@@ -86,13 +88,27 @@ You are also able to view how completed certain territories and individual addre
 
 ### List of Assignments
 
-You can view a list of all the ministry slips you have assigned to publishers.* To do so, tap the "Account" button at the top of the mapper page and select "Assignments" in the dropdown list.
+You can view a list of all the ministry slips you have assigned to publishers.* To do so, tap the "Account" button at the top of the mapper page and select "Assignments" in the dropdown list (Fig. 2.5).
+
+<table><tr><td>
+<p align="center">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/125553437/f58ee0f1-54b0-4563-a0d1-c932c62692da">
+<p align="center">Fig. 2.5</p>
+</p>
+</table></tr></td>
 
 _*You can only view the slips that you have personally assigned. To see the slips that are assigned by other conductors or administrators, please enquire the particular conductor/administrator who have made the assignments._
 
-In the list of assignments, you will be able to view when each slip was assigned and will expire. You will also know which slips are  personal* or not. Only personal slips would have the publisher's name attached, provided that the one assigning has also keyed in the publisher's name.
+In the list of assignments (Fig. 2.6), you will be able to view when each slip was assigned and will expire. You will also know which slips are  personal* or not. Only personal slips would have the publisher's name attached, provided that the one assigning has also keyed in the publisher's name.
 
 _*Personal slips can only be assigned by Administrators._
+
+<table><tr><td>
+<p align="center">
+   <img width="300px" src="https://github.com/rimorin/ministry-mapper/assets/125553437/e4bbd247-877d-4479-b0b9-20d713db881b">
+<p align="center">Fig. 2.6</p>
+</p>
+</table></tr></td>
 
 Deleting an assigned slip will cause the ministry slip to expire/become unusable for publishers earlier. To do so, tap on the bin icon (🗑️) beside each assigned slip.
 
