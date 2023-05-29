@@ -405,9 +405,23 @@ Administrators can allow newly-registered users to use their congregation's mapp
 
 Before inviting a user to your congregation's mapper, make sure the individual has created and verified an account in the Ministry Mapper's homepage. Additionally, the individual will have to inform their SO or Territory servant once they have created an account.
 
-To invite the user to your mapper, select "Users" at the top-right corner of the territory page, and tap "Invite" from the dropdown list.
+To invite the user to your mapper using the computer, select "Users" at the top-right corner of the territory page. If you are using a phone, select the button with three lines (☰) at the top right corner of the page, and selecting the "Users" button. From the provided  dropdown list, select "Invite." (Fig. 24.1)
 
-In the "Invite User" form, enter the user's email that they have registered an account with. Next, select the role you would like the user to have.
+<table><tr><td>
+<p align="center">
+   <img width="400px" src="https://github.com/rimorin/ministry-mapper/assets/125553437/41367646-7f90-4b62-8b51-25d099a42f9f">
+<p align="center">Fig. 24.1</p>
+</p>
+</table></tr></td>
+
+In the "Invite User" form (Fig. 24.2), enter the user's email that they have registered an account with. Next, select the role you would like the user to have.
+
+<table><tr><td>
+<p align="center">
+   <img width="400px" src="https://github.com/rimorin/ministry-mapper/assets/125553437/8d5d30db-c307-46b9-8bf7-f1718f292a07">
+<p align="center">Fig. 24.2</p>
+</p>
+</table></tr></td>
 
 * **Read-only** allows the user to only view the available territories and addresses in the congregation's mapper. They are unable to make any modifications to them.
 *  **Conductor** allows the user to assign slips to publishers, on top of viewing the territories and addresses. _(See "[For Conductors](https://github.com/rimorin/ministry-mapper/wiki/For-Conductors)" for more information regarding this role.)_
@@ -417,10 +431,33 @@ Tap the "Invite" button once you are done. If successful, a notification will ap
 
 ### Managing Users
 
-To manage users in your mapper, select "Users" at the top-right corner of the territory page, and tap "Manage" from the dropdown list.
+To manage users in your mapper, again select "Users" at the top of the territory page, and tap "Manage" from the provided dropdown list. (Fig. 24.3)
 
-In the provided list, you will be able to view every user (excluding your own) registered to the mapper, with their assigned roles stated beside them. The initial **R** refers to **Read-only** users, **C** refers to **Conductor** users, and **A** refers to **Administrator** users. 
+<table><tr><td>
+<p align="center">
+   <img width="400px" src="https://github.com/rimorin/ministry-mapper/assets/125553437/e0c03e4d-f00d-46a5-98b8-7fd68a56e980">
+<p align="center">Fig. 24.3</p>
+</p>
+</table></tr></td>
 
-To change a user's role, select the user from the list. Tap on their new roles from the provided form, and tap "Save" once you are done. The newly-assigned role will be immediately reflected on the list.
+In the provided list (Fig. 24.4), you will be able to view every user (excluding your own) registered to the mapper, with their assigned roles stated beside them. The initial **R** refers to **Read-only** users, **C** refers to **Conductor** users, and **A** refers to **Administrator** users.
+
+<table><tr><td>
+<p align="center">
+   <img width="400px" src="https://github.com/rimorin/ministry-mapper/assets/125553437/1f34a40c-1936-47fe-8860-deb4e1016a92">
+<p align="center">Fig. 24.4</p>
+</p>
+</table></tr></td>
+
+To change a user's role, select the user from the list. Tap on their new roles from the provided form (Fig. 24.5), and tap "Save" once you are done. The newly-assigned role will be immediately reflected on the list. However, if you have selected "Delete Access" for the user, the user will be thereafter unable to gain access to your congregation's mapper.*
+
+_*Please do note that the user is still able to view any assigned territory slips if they gain access to them through a publisher's link._
+
+<table><tr><td>
+<p align="center">
+   <img width="400px" src="https://github.com/rimorin/ministry-mapper/assets/125553437/d6c8f8c4-c436-460e-bfe6-6224c97de6d1">
+<p align="center">Fig. 24.5</p>
+</p>
+</table></tr></td>
 
 _**<a href="#Contents">Back to Top</a>**_
