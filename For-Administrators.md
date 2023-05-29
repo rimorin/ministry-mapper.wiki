@@ -14,6 +14,7 @@
 1. <a href="#10">Assigning Slips (for Personal Territory)
 1. <a href="#11">Giving Instructions (to Publishers)</a>
 1. <a href="#12">Receiving Feedback (from Publishers)</a>
+1. <a href="#13">Inviting and Managing Users</a>
 
 <a name="1" />
 
@@ -395,5 +396,31 @@ Should there be any feedback provided by a publisher in the ministry slip, the �
 You will now be able to view the feedback provided by the publisher. To go back to viewing the slip, tap the “Close” button.
 
 If you would like to clear the feedback after reading, simply delete the written feedback in the textbox and tap “Save”.
+
+## 13. Inviting and Managing Users
+
+Administrators can allow newly-registered users to use their congregation's mapper. They can also change the roles of current users in their mapper.
+
+### Inviting Users
+
+Before inviting a user to your congregation's mapper, make sure the individual has created and verified an account in the Ministry Mapper's homepage. Additionally, the individual will have to inform their SO or Territory servant once they have created an account.
+
+To invite the user to your mapper, select "Users" at the top-right corner of the territory page, and tap "Invite" from the dropdown list.
+
+In the "Invite User" form, enter the user's email that they have registered an account with. Next, select the role you would like the user to have.
+
+* **Read-only** allows the user to only view the available territories and addresses in the congregation's mapper. They are unable to make any modifications to them.
+*  **Conductor** allows the user to assign slips to publishers, on top of viewing the territories and addresses. _(See "[For Conductors](https://github.com/rimorin/ministry-mapper/wiki/For-Conductors)" for more information regarding this role.)_
+*  **Administrator** allows the user to have all capabilities listed in this section of the Wiki. They are also able to invite and manage users of your congregation's mapper.
+
+Tap the "Invite" button once you are done. If successful, a notification will appear stating that the user has been granted access to your mapper.
+
+### Managing Users
+
+To manage users in your mapper, select "Users" at the top-right corner of the territory page, and tap "Manage" from the dropdown list.
+
+In the provided list, you will be able to view every user registered to your mapper, with their assigned roles stated beside them. The initial **R** refers to **Read-only** users, **C** refers to **Conductor** users, and **A** refers to **Administrator** users. 
+
+To change a user's role, select the user from the list. Tap on their new roles from the provided form, and tap "Save" once you are done. The newly-assigned role will be immediately reflected on the list.
 
 _**<a href="#Contents">Back to Top</a>**_
