@@ -419,7 +419,7 @@ Tap the "Invite" button once you are done. If successful, a notification will ap
 
 To manage users in your mapper, select "Users" at the top-right corner of the territory page, and tap "Manage" from the dropdown list.
 
-In the provided list, you will be able to view every user registered to your mapper, with their assigned roles stated beside them. The initial **R** refers to **Read-only** users, **C** refers to **Conductor** users, and **A** refers to **Administrator** users. 
+In the provided list, you will be able to view every user (excluding your own) registered to the mapper, with their assigned roles stated beside them. The initial **R** refers to **Read-only** users, **C** refers to **Conductor** users, and **A** refers to **Administrator** users. 
 
 To change a user's role, select the user from the list. Tap on their new roles from the provided form, and tap "Save" once you are done. The newly-assigned role will be immediately reflected on the list.
 
