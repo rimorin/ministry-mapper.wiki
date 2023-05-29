@@ -449,7 +449,7 @@ In the provided list (Fig. 24.4), you will be able to view every user (excluding
 </p>
 </table></tr></td>
 
-To change a user's role, select the user from the list. Tap on their new roles from the provided form (Fig. 24.5), and tap "Save" once you are done. The newly-assigned role will be immediately reflected on the list. However, if you have selected "Delete Access" for the user, the user will be thereafter unable to gain access to your congregation's mapper.*
+To change a user's role, select the user from the list. Tap on their new roles from the provided form (Fig. 24.5), and tap "Save" once you are done. The newly-assigned role will be immediately reflected on the list. However, if you have selected "Delete Access" for the user, the user will thereafter be unable to gain access to your congregation's mapper.*
 
 _*Please do note that the user is still able to view any assigned territory slips if they gain access to them through a publisher's link._
 
