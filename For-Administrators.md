@@ -15,7 +15,7 @@
 1. <a href="#11">Giving Instructions (to Publishers)</a>
 1. <a href="#12">Receiving Feedback (from Publishers)</a>
 1. <a href="#13">Inviting and Managing Users</a>
-
+1. <a href="#14">Other Congregation Settings</a>
 <a name="1" />
 
 ## 1. Entering your Congregation’s Mapper
@@ -405,7 +405,7 @@ Administrators can allow newly-registered users to use their congregation's mapp
 
 Before inviting a user to your congregation's mapper, make sure the individual has created and verified an account in the Ministry Mapper's homepage. Additionally, the individual will have to inform their SO or Territory servant once they have created an account.
 
-To invite the user to your mapper using the computer, select "Users" at the top-right corner of the territory page. If you are using a phone, select the button with three lines (☰) at the top right corner of the page, and selecting the "Users" button. From the provided  dropdown list, select "Invite." (Fig. 24.1)
+To invite the user to your mapper using the computer, select "Users" at the top-right corner of the territory page. If you are using a phone, select the button with three lines (☰) at the top right corner of the page, and select the "Users" button. From the provided  dropdown list, select "Invite." (Fig. 24.1)
 
 <table><tr><td>
 <p align="center">
@@ -459,5 +459,31 @@ _*Please do note that the user is still able to view any assigned territory slip
 <p align="center">Fig. 24.5</p>
 </p>
 </table></tr></td>
+
+<a name='13'/>
+
+## 13. Other Congregation Settings
+
+To view more congregation settings, select "Account" at the top-right corner of the territory page. If you are using a phone, select the button with three lines (☰) at the top right corner of the page, and select the "Account" button. From the provided  dropdown list, select "Congregation." (Fig. 25.1)
+
+<table><tr><td>
+<p align="center">
+   <img width="400px" src="https://github.com/rimorin/ministry-mapper/assets/125553437/cc35f057-bd95-471d-bdbb-327d896bf50a">
+<p align="center">Fig. 25.1</p>
+</p>
+</table></tr></td>
+
+In the congregation setting window (Fig. 25.2), you can:
+- Change the number of "Not at Home" tries before the slip decides the unit is counted in the completion percentage
+- Change the duration of an assigned slip before it expires
+
+<table><tr><td>
+<p align="center">
+   <img width="400px" src="https://github.com/rimorin/ministry-mapper/assets/125553437/bb253154-8530-4d80-a9fe-3f51bf415a42">
+<p align="center">Fig. 25.2</p>
+</p>
+</table></tr></td>
+
+Once you are satisfied in changing the settings, tap on "Save." If successful, a notification will appear stating that the congregation settings has been updated.
 
 _**<a href="#Contents">Back to Top</a>**_
