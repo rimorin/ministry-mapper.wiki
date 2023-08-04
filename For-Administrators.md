@@ -397,6 +397,8 @@ You will now be able to view the feedback provided by the publisher. To go back 
 
 If you would like to clear the feedback after reading, simply delete the written feedback in the textbox and tap “Save”.
 
+<a name='13'/>
+
 ## 13. Inviting and Managing Users
 
 Administrators can allow newly-registered users to use their congregation's mapper. They can also change the roles of current users in their mapper.
@@ -460,9 +462,9 @@ _*Please do note that the user is still able to view any assigned territory slip
 </p>
 </table></tr></td>
 
-<a name='13'/>
+<a name='14'/>
 
-## 13. Other Congregation Settings
+## 14. Other Congregation Settings
 
 To view more congregation settings, select "Account" at the top-right corner of the territory page. If you are using a phone, select the button with three lines (☰) at the top right corner of the page, and select the "Account" button. From the provided  dropdown list, select "Congregation." (Fig. 25.1)
 
