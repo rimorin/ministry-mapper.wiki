@@ -476,6 +476,7 @@ To view more congregation settings, select "Account" at the top-right corner of 
 </table></tr></td>
 
 In the congregation setting window (Fig. 25.2), you can:
+- Change the name of the congregation
 - Change the number of "Not at Home" tries before the slip decides the unit is counted in the completion percentage
 - Change the duration of an assigned slip before it expires
 
