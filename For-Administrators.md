@@ -482,7 +482,7 @@ In the congregation setting window (Fig. 25.2), you can:
 
 <table><tr><td>
 <p align="center">
-   <img width="400px" src="https://github.com/rimorin/ministry-mapper/assets/125553437/bb253154-8530-4d80-a9fe-3f51bf415a42">
+   <img width="400px" src="https://github.com/rimorin/ministry-mapper/assets/125553437/fc4ea3b5-4637-4727-82fb-0a85837d0601">
 <p align="center">Fig. 25.2</p>
 </p>
 </table></tr></td>
