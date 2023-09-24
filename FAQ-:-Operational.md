@@ -14,7 +14,7 @@ This page includes frequently-asked questions about how to operate Ministry Mapp
 
 **Can I adjust the default expiry hours of a slip ?**
 
-> Yes. Pls contact MM support if you wish to adjust the time.
+> Yes. Administrators can configure the expiry hours.
 
 **Can I use MM without internet access ?**
 
