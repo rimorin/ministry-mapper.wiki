@@ -492,10 +492,10 @@ Once you are satisfied in changing the settings, tap on "Save." If successful, a
 
 <a name='15'/>
 
-## 13. Inviting and Managing Users
+## 15. Household Options
 
-Administrators can allow newly-registered users to use their congregation's mapper. They can also change the roles of current users in their mapper.
+Test.
 
-### Inviting Users
+### Test2
 
 _**<a href="#Contents">Back to Top</a>**_
