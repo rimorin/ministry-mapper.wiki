@@ -16,6 +16,7 @@
 1. <a href="#12">Receiving Feedback (from Publishers)</a>
 1. <a href="#13">Inviting and Managing Users</a>
 1. <a href="#14">Other Congregation Settings</a>
+1. <a href="#15">Household Options</a>
 <a name="1" />
 
 ## 1. Entering your Congregation’s Mapper
@@ -488,5 +489,13 @@ In the congregation setting window (Fig. 25.2), you can:
 </table></tr></td>
 
 Once you are satisfied in changing the settings, tap on "Save." If successful, a notification will appear stating that the congregation settings has been updated.
+
+<a name='15'/>
+
+## 13. Inviting and Managing Users
+
+Administrators can allow newly-registered users to use their congregation's mapper. They can also change the roles of current users in their mapper.
+
+### Inviting Users
 
 _**<a href="#Contents">Back to Top</a>**_
