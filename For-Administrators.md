@@ -490,7 +490,7 @@ In the congregation setting window (Fig. 25.2), you can:
 
 Once you are satisfied in changing the settings, tap on "Save." If successful, a notification will appear stating that the congregation settings has been updated.
 
-<a name='15'/>
+<a name='15-congregation-options'/>
 
 ## 15. Household Options
 
