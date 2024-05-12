@@ -494,8 +494,22 @@ Once you are satisfied in changing the settings, tap on "Save." If successful, a
 
 ## 15. Household Options
 
-Test.
+You have the option to manually create household ethnicities. This gives publishers the ability to input such details via the 'Household' dropdown list while they are marking units/houses in their assigned slip.
 
-### Test2
+To do so, select "Congregation" at the top-right corner of the Ministry Mapper. If you are using a phone, select the button with three lines (☰) at the top right corner of the page, and select the "Congregation" button. From the provided dropdown list, select "Household Options."
+
+In the "Household Options" form, select "New Option" to create a new selectable household ethnicity. You are able to input the following details for each ethnicity option:
+
+* **Code** — The abbreviation or acronym of the said ethnicity. It is recommended that you limit the code to just two characters. For example, an Indonesian householder can be abbreviated as "id" for the code.
+
+This code will appear on the unit/house of the ministry slip after a publisher inputs it. You may consider using the following set of [household ethnicity codes](https://github.com/rimorin/ministry-mapper/wiki/For-Publishers#household-ethnicity) found in the publisher's section of this wiki for your own use in your congregation slips.
+
+* **Description** — A concise description of the ethnicity. This description will appear in the dropdown list when publishers want to key in the household ethnicity of a unit/house.
+
+* **Sequence** — The order in which the household ethnicity will appear in the dropdown list. Keying a lower digit will bring the ethnicity higher on the list. The order starts at the top from '0,' and subsequent increasing digits for each ethnicity will bring them lower down the list.
+
+* **Countable** — This option, when checked, will require the publisher to mark the chosen unit as "done" before it can be considered as part of the slip completion percentage. When unchecked, the household ethnicity will be considered as as part of the completion percentage whether or not if the unit/house has been considered "done," so long as the ethnicity is solely keyed in to the unit/house of the slip.
+
+* **Default** — This option, when chosen, will automatically define each unit/house as the ethnicity when a user creates a ministry slip. The ethnicity code however will not appear on the slip. You can only select one household ethnicity as the default choice.
 
 _**<a href="#Contents">Back to Top</a>**_
