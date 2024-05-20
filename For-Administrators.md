@@ -102,7 +102,7 @@ To create a public address, tap “New Address” at the top-right corner of the
 
 In the form, key in the map number*, map name (also known as the address name), and the map coordinates (using Google Maps).
 
-_*The map number is a six digit-based identifier for your slip. These digits can be decided within yourself in your own congregation._
+_*The map number is a six-digit identifier for your slip, and you can choose these digits within your own congregation._
 
 Using the provided slider, select the number of floors the building has.
 
