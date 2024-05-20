@@ -100,7 +100,9 @@ To create a public address, tap “New Address” at the top-right corner of the
 </p>
 </table></tr></td>
 
-In the form, fill in the building’s postal code and address name.
+In the form, key in the map number*, map name (also known as the address name), and the map coordinates (using Google Maps).
+
+_*The map number is a six digit-based identifier for your slip. These digits can be decided within yourself in your own congregation._
 
 Using the provided slider, select the number of floors the building has.
 
@@ -108,7 +110,7 @@ To input units in the ‘Unit Sequence’ box, fill in the unit numbers present 
 
 <table><tr><td>
 <p align="center">
-   <img width="650px" src="https://user-images.githubusercontent.com/125553437/236756156-cc80eb47-c7d0-44df-9cc6-f79a53b34c59.png">
+   <img width="650px" src="https://github.com/rimorin/ministry-mapper/assets/125553437/00acbe97-281a-403b-8a9d-b453faaab342">
 <p align="center">Fig. 10</p>
 </p>
 </table></tr></td>
@@ -120,13 +122,14 @@ Once you have filled in all of the public address details, tap “Save”. Your 
 Public addresses create ministry slips that are used for private houses within an estate, such as bungalows, semi-detached houses and terraced houses.
 
 To create a private address, tap “New Address” at the top-right corner of the territory page. Select “Private” from the dropdown list.
-In the form, fill in the building’s postal code and address name.
+
+In the form, key in the map number, map name (also known as the address name), and the map coordinates (using Google Maps).
 
 To input the individual house numbers in the ‘House Sequence’ box, fill in the numbers of each house in an ascending order. For example, if an estate has house numbers 16, 17, 18, and 19, please input them as “16, 17, 18, 19”. Please use commas (,) to separate each house number. You may view the correct and incorrect examples below for reference (Fig. 11).
 
 <table><tr><td>
 <p align="center">
-   <img width="650px" src="https://user-images.githubusercontent.com/125553437/236757234-9378c3bd-c8e9-456a-a724-9c3f3719ef08.png">
+   <img width="650px" src="https://github.com/rimorin/ministry-mapper/assets/125553437/ba01e697-31be-4f73-aae2-2c8ecc7238ce">
 <p align="center">Fig. 11</p>
 </p>
 </table></tr></td>
@@ -269,7 +272,8 @@ Territory Sequence indicates where each house is placed within the slip. “0”
 </p>
 </table></tr></td>
 
-Property Postal is an optional postal code that you can input if the house itself has a different postal code on the estate. Saving an optional property postal code will cause a “Direction” button to appear within the form when it’s viewed by publishers again. This button can help publishers navigate on Google Maps using that specific postal code, rather than the one provided on the ministry slip itself.
+Public addresses offer the option to change the map coordinates for each house using Google Maps. By saving a custom coordinate, the publisher can see the house's exact location on Google Maps when they tap the 'Direction' button for that house in the form. If the publisher wants to view the general map coordinates of the entire estate, they can use the 'Direction' button at the top of the ministry slip menu.
+
 Remember to tap “Save” after you have done marking the slip accordingly.
 
 ### Add/Delete House (for Private Addresses only)
